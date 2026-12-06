@@ -20,8 +20,7 @@ const MOVIES = [
     ],
     image: "images/spiderman-into-the-spiderverse.webp",
     post : "posters/spiderman-into-the-spiderverse.webp",
-    movie: "https://drive.google.com/file/d/1Gp-v1xvRausPDh9c88yxOSFusXM9dkwE/preview",
-    producer: ["Sony Pictures Entertainment","Marvel Entertainment","Columbia Pictures","Sony Pictures Animation","Avi Arad Productions","Lord Miller"]
+    movie: "https://drive.google.com/file/d/1Gp-v1xvRausPDh9c88yxOSFusXM9dkwE/preview"
   },
   {
     id: "spiderman2-across-the-spiderverse",
@@ -172,17 +171,17 @@ const MOVIES = [
   },
   {
     id: "la-leyenda-de-la-nahuala",
-    title: "La Leyenda de la Nahuala | Próximamente",
+    title: "La Leyenda de la Nahuala",
     year: 2007,
-    duration: "1h ",
+    duration: "1h 35m",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Infantil", "Terror"],
+    description: "Leo debe reunir todo el valor que pueda para rescatar a su hermano Nando de la maldición de la Nahuala, el personaje de las historias con las que Nando lo asustaba.",
     trailerUrl: "trailers/",
     image: "images/la-leyenda-de-la-nahuala.webp",
     post: "posters/la-leyenda-de-la-nahuala.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1zysxuqcGdEs7E5aTMA3gT6pnS2p2eSV5/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-de-la-llorona",
@@ -245,17 +244,17 @@ const MOVIES = [
   },
   {
     id: "las-leyendas_el-origen",
-    title: "La Leyendas - El Origen | Próximamente",
-    year: 2018,
-    duration: "1h ",
+    title: "La Leyendas - El Origen",
+    year: 2022,
+    duration: "1h 25m",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Terror", "Aventura","Infantil"],
+    description: "La vida de Finado y Moribunda cambia radicalmente cuando su misión se vuelve salvar a un bebé humano que cruzó el portal que separa los Reinos de los Vivos y los Muertos ya que ha arruinado los malévolos planes de Moira, una poderosa hechicera.",
     trailerUrl: "trailers/",
     image: "images/las-leyendas_el-origen.webp",
     post: "posters/las-leyendas_el-origen.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1qZeUIvKCizmy5glUvkiCveeywxFnsxw8/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-de-los-chaneques",
@@ -628,8 +627,8 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "images/miraculous-world-5.webp",
     post : "posters/miraculous-tokio.jpg",
-    movie: "aun no",
-    estreno: "https://drive.google.com/file/d/1e9r7j8CkkhBpx0EPWwxoIshq3ZklTO06/preview"
+    movie: "https://drive.google.com/file/d/1e9r7j8CkkhBpx0EPWwxoIshq3ZklTO06/preview",
+    estreno:"maraton"
   },
   {
     id: "miraculous-awakening",
@@ -639,7 +638,10 @@ const MOVIES = [
     rating: "PG-",
     genres: ["Animación", "Aventura", "Romance","Infantil","Músical"],
     description:"Un guardián de joyas mágicas convierte a una chica peculiar y a un chico popular en superhéroes. No obstante, jamás podrán revelar su verdadera identidad, ni siquiera el uno al otro.",
-    trailerUrl: "trailers/miraculous-awakening.mp4",
+    trailerUrl: [
+      "trailers/miraculous-awakening.mp4",
+      "trailers/clip/Por-supuesto-que-tenía-que-salir-el-mimo-en-La-Pelicula.mp4"
+                ],
     image: "https://preview.redd.it/predictions-hopes-for-the-miraculous-awakening-sequels-v0-i9xn116q7jtb1.jpg?width=640&crop=smart&auto=webp&s=282d8dd69dbe6cce784798e6029b62fb3ca7fbfa",
     post: "posters/miraculous-awakening.webp",
     movie: "https://drive.google.com/file/d/1LxopTMByDv1hArzUF0mnjodfHOoHJx4h/preview"
@@ -786,7 +788,7 @@ const MOVIES = [
     rating: "PG-13",
     genres: ["Comedia", "Acción"],
     description:"Wade Wilson (Deadpool) abandona su retiro para unirse a una versión alterna de Wolverine, con el objetivo de salvar el multiverso de una amenaza externa. La historia comienza cuando la Autoridad de Variación Temporal (TVA) interrumpe la vida de Wade, llevándolo a una misión para enfrentar una crisis que podría borrar su universo de la existencia.",
-    trailerUrl: sampleTrailer,
+    trailerUrl: "trailers/clip/Desde que Deadpool vio esas armas se enamoro 😎😎😍(720P_HD).mp4",
     image: "https://moviepostermexico.com/cdn/shop/files/deadpool_and_wolverine_ver6_xlg_1024x1024@2x.jpg?v=1725044429",
     post: "posters/deadpool-3.webp",
     movie: "https://drive.google.com/file/d/1w9pPohiLbkp3GTjTJNqPsh60khrX68Ab/preview"
@@ -1216,7 +1218,7 @@ const MOVIES = [
   },
   {
     id: "toy-story-5",
-    title: "Toy Story 5 | No Disponible",
+    title: "Toy Story 5",
     year: 2026,
     duration: "1h 37min",
     rating: "PG-13",
@@ -1225,7 +1227,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "https://lumiere-a.akamaihd.net/v1/images/toy_story_c00b8d79.jpeg?region=0,0,1080,1350",
     post: "posters/toy-story-5.webp",
-    movie: "https://drive.google.com/file/d/1dpCvmTc6mRO38j9leJkY1s4Z6d-Pf5b4/preview",
+    movie: "https://drive.google.com/file/d/1jpjpgs6uTEoa7JSdVwoEO_Pc2QulQ2Cv/preview",
     estreno:"maraton"
   },
   {
@@ -1239,7 +1241,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "https://m.media-amazon.com/images/M/MV5BYWI0NTNlN2MtMWRjNy00M2QwLWFlZTgtZTlkMTZiYTU2NTk1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     post: "posters/guardians-of-the-galaxy.webp",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1x5il-6bRAx6IGrwWnZlNrNwbc-GW16WK/preview",
     estreno: "Próximamente"
   },
   {
@@ -1266,7 +1268,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "https://lumiere-a.akamaihd.net/v1/images/lat_2ae5e247.jpeg",
     post: "posters/guardians-of-the-galaxy-3.webp",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1x5il-6bRAx6IGrwWnZlNrNwbc-GW16WK/preview",
     estreno: "Próximamente"
   },
   {
@@ -1469,6 +1471,20 @@ const MOVIES = [
     image: "images/inside-out.webp",
     post: "posters/inside-out.webp",
     movie: "https://drive.google.com/file/d/1kslY9Cn_36FdWj5ken5k_zJIUoshuxIA/preview"
+  },
+  {
+    id: "inside-out2",
+    title: "Intensamente 2 - 360 (Grabado de Cine)",
+    year: 2024,
+    duration: "1h 36m",
+    rating: "PG-13",
+    calidad: "360p",
+    genres: ["Infantil","Comedia","Animación"],
+    description:"Ahora que es adolescente, Riley experimenta nuevos sentimientos como Ansiedad y Envidia, que se imponen a los viejos mientras ella duda sobre si abandonar a sus antiguas amigas por otras de la escuela secundaria.",
+    trailerUrl: sampleTrailer,
+    image: "images/inside-out2.webp",
+    post: "posters/inside-out2.webp",
+    movie: "https://drive.google.com/file/d/19t0x3ixt8Xbf9ZV9dqhqdGWZevUsnt-K/preview"
   },
   {
     id: "inside-out2-720",
@@ -1699,7 +1715,7 @@ const MOVIES = [
 },
 {
     id: "a-wild-robot",
-    title: "Robot Salvaje",
+    title: "Robot Salvaje | No Disponible",
     year: 2024,
     duration: "1h 42m",
     rating: "PG-13",
@@ -2352,7 +2368,7 @@ const MOVIES = [
 },
 {
     id: "leo-2023",
-    title: "Proximamente | Leo",
+    title: "Leo",
     year: 2023,
     duration: "1h ",
     rating: "B",
@@ -2363,7 +2379,7 @@ const MOVIES = [
     image: image,
     post: "posters/leo-2023.webp",
     movie: "",
-    estreno: "Próximamente"
+    estreno: "maraton"
 },
 {
     id: "movie-20",
@@ -2482,7 +2498,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/the-proposal.webp",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1Ty3Txn_Vx-7m37MnRMRP8_JJ2ggcgKgW/preview",
     estreno:"maraton"
 },
 {
@@ -2568,19 +2584,19 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1jDVBJCskPOH3p3cct7kJX52d3wlRxw16/preview"
 },
 {
-    id: "movie-32-1_the-devil-wears-prada-2",
-    title: "Muy Proximamente | El Diablo Viste a la Moda 2",
+    id: "the-devil-wears-prada-2",
+    title: "El Diablo Viste a la Moda 2",
     year: 2026,
-    duration: "1h ",
+    duration: "2h 1m",
     rating: "B",
     calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    genres: ["Drama","Comedia"],
+    description:"Andy Sachs regresa a Runway mientras Miranda Priestly explora un nuevo panorama mediático y el lugar que ocupa Runway en él. Se reencuentran con otra ex asistente, Emily, quien ahora dirige una marca de lujo con los fondos necesarios para asegurar la supervivencia de Runway.",
     trailerUrl: "trailers/",
     image: image,
     post: "posters/the-devil-wears-prada-2.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1Il49GBj3wNwqactN52bsGTNC_1XdI90O/preview",
+    estreno: "maraton"
 },
 {
     id: "movie-33-the-mandalorian-&-grogu",
@@ -2981,6 +2997,48 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1ZExdDZPZ6Dh4eJ7CnT2jaEH4p89Vh5qa/preview"
 },
 {
+    id: "chainsaw-man-arco-de-reze-720",
+    title: "Chainsaw Man  - Arco de Reze - Película completa en Español Latino 🇲🇽",
+    year: 2025,
+    duration: "1h 45m",
+    rating: "B",
+    calidad: "720p",
+    genres: ["Animación","Anime","Terror","Acción"],
+    description:"En medio de una guerra sangrienta entre demonios y cazadores, comienza otra batalla en el corazón de Denji al conocer a una misteriosa chica llamada Reze. Denji se prepara para su batalla más letal.",
+    trailerUrl: "trailers/",
+    keywords: [
+    "chainsawman",
+    "chainsawMan",
+    "chainsaw-man",
+    "denji",
+    "reze"
+    ],
+    image: "images/chainsaw-man-arco-de-reze.webp",
+    post: "posters/chainsaw-man-arco-de-reze.webp",
+    movie: "https://drive.google.com/file/d/1bz_9jKz7Ko-yIl07zRlzMfiQI9-d8OWO/preview"
+},
+{
+    id: "chainsaw-man-arco-de-reze-480",
+    title: "Chainsaw Man – La Película - Arco de Reze - SUB ESPAÑOL",
+    year: 2025,
+    duration: "1h 45m",
+    rating: "B",
+    calidad: "480p",
+    genres: ["Animación","Anime","Terror","Acción"],
+    description:"En medio de una guerra sangrienta entre demonios y cazadores, comienza otra batalla en el corazón de Denji al conocer a una misteriosa chica llamada Reze. Denji se prepara para su batalla más letal.",
+    trailerUrl: "trailers/",
+    keywords: [
+    "chainsawman",
+    "chainsawMan",
+    "chainsaw-man",
+    "denji",
+    "reze"
+    ],
+    image: "images/chainsaw-man-arco-de-reze.webp",
+    post: "posters/chainsaw-man-arco-de-reze.jpg",
+    movie: "https://drive.google.com/file/d/1RuAAICpX5bXmT6Oqcshjn-QI9pI6QrcR/preview"
+},
+{
     id: "backrooms",
     title: "Backrooms: Sin Salida",
     year: 2026,
@@ -3098,18 +3156,21 @@ const MOVIES = [
     movie: "..."
 },
 {
-    id: "movie-62_jeepers-creepers",
-    title: "Jeepers Creepers | Próximamente",
+    id: "jeepers-creepers",
+    title: "Jeepers Creepers",
     year: 2001,
-    duration: "0h",
-    rating: "B",
+    duration: "1h 30m",
+    rating: "C",
     calidad: "720p",
-    genres: ["..."],
-    description:"...",
+    genres: ["Terror","Misterio"],
+    description:"Trish y Darry, dos hermanos universitarios, viajan por carretera para ir a visitar a sus padres. Por el camino sintonizan una canción que anuncia la presencia de una criatura aterradora, un ser demencial que quiere algo de ellos.",
+    keywords:[
+      "El Demonio"
+    ],
     trailerUrl: "trailers/",
-    image: image,
-    post: "posters/no-disponible-cat.png",
-    movie: "...",
+    image: "images/jeepers-creepers.webp",
+    post: "posters/jeepers-creepers.webp",
+    movie: "https://drive.google.com/file/d/1bjwD_wXros0Gp07L5sKCNDCOMYeNBBT5/preview",
     estreno:"maraton"
 }
 ];
