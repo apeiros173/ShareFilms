@@ -512,3 +512,64 @@ footer {
     }
 
 }
+/* =====================================
+   CONTENEDOR DE IMAGEN Y REPRODUCTOR
+===================================== */
+
+.modal-media {
+    width: 100%;
+    position: relative;
+    background: #000;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+/* Reproductor de Google Drive */
+
+.modal-iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    background: #000;
+}
+
+/* Botón para regresar a la información */
+
+.player-back-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.player-back-button:hover {
+    background: #383838;
+}
+.episode-link {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.episode-link:hover {
+    background-color: #b80710;
+    transform: scale(1.04);
+}
+
+.episode-link:active {
+    transform: scale(0.98);
+}
