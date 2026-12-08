@@ -1,4 +1,3 @@
-
 document.addEventListener('DOMContentLoaded', () => {
     'use strict';
 
@@ -34,6 +33,11 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
     }
 
+    if (!modal) {
+        console.error('No se encontró el modal #modal.');
+        return;
+    }
+
     // ==========================================
     // OPTIMIZADOR DEL REPRODUCTOR
     // ==========================================
@@ -61,6 +65,56 @@ document.addEventListener('DOMContentLoaded', () => {
         clasificacion: p.rating || '',
         keywords: Array.isArray(p.keywords) ? p.keywords : []
     }));
+
+    // ==========================================
+    // ÍNDICE DE PELÍCULAS
+    // ==========================================
+
+    const moviesById = new Map();
+
+    peliculas.forEach(p => {
+        moviesById.set(p.id, p);
+    });
+
+    // ==========================================
+    // GESTIÓN DE URL
+    // ==========================================
+
+    function actualizarURL(pelicula = null, reproducir = false, metodo = 'push') {
+
+        const url = new URL(window.location.href);
+
+        if (pelicula) {
+
+            url.searchParams.set('id', pelicula.id);
+
+            if (reproducir) {
+                url.searchParams.set('play', '1');
+            } else {
+                url.searchParams.delete('play');
+            }
+
+        } else {
+
+            url.searchParams.delete('id');
+            url.searchParams.delete('play');
+
+        }
+
+        const state = pelicula
+            ? {
+                shareFilms: true,
+                movieId: pelicula.id,
+                playing: reproducir
+            }
+            : null;
+
+        if (metodo === 'replace') {
+            history.replaceState(state, '', url);
+        } else {
+            history.pushState(state, '', url);
+        }
+    }
 
     // ==========================================
     // VOTOS
@@ -120,6 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentVideo = '';
 
     function cerrarReproductor() {
+
         if (window.ShareFilmsOptimizer) {
             ShareFilmsOptimizer.stop();
         } else if (player) {
@@ -127,10 +182,73 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    function abrirModal(p) {
+    // ==========================================
+    // REPRODUCIR PELÍCULA
+    // ==========================================
+
+    function reproducirPelicula(actualizarHistorial = true) {
+
+        if (!currentVideo) {
+            alert(
+                'Esta película no tiene un enlace de reproducción disponible.'
+            );
+            return;
+        }
+
+        if (actualizarHistorial) {
+
+            const params = new URLSearchParams(window.location.search);
+
+            // Evitar crear entradas duplicadas si ya está reproduciéndose
+            if (
+                params.get('play') === '1' &&
+                params.get('id') === modal.dataset.currentMovie
+            ) {
+                actualizarURL(
+                    moviesById.get(modal.dataset.currentMovie),
+                    true,
+                    'replace'
+                );
+            } else {
+                actualizarURL(
+                    moviesById.get(modal.dataset.currentMovie),
+                    true,
+                    'push'
+                );
+            }
+        }
+
+        if (window.ShareFilmsOptimizer) {
+            ShareFilmsOptimizer.play(currentVideo);
+        } else if (player) {
+            player.src = currentVideo;
+        }
+
+        player?.scrollIntoView({
+            behavior: 'smooth',
+            block: 'center'
+        });
+    }
+
+    // ==========================================
+    // ABRIR MODAL
+    // ==========================================
+
+    function abrirModal(p, options = {}) {
+
+        const {
+            actualizarHistorial = true,
+            reproducir = false
+        } = options;
+
         cerrarReproductor();
 
         currentVideo = p.video;
+
+        // Actualizar URL al abrir la película
+        if (actualizarHistorial) {
+            actualizarURL(p, false, 'push');
+        }
 
         modal.style.display = 'flex';
 
@@ -152,9 +270,19 @@ document.addEventListener('DOMContentLoaded', () => {
             movieVotes[p.id].dislike;
 
         modal.dataset.currentMovie = p.id;
+
+        // Reproducción automática si el enlace lo solicita
+        if (reproducir) {
+            reproducirPelicula(false);
+        }
     }
 
-    function cerrarModal() {
+    // ==========================================
+    // CERRAR MODAL
+    // ==========================================
+
+    function cerrarModal(actualizarHistorial = true) {
+
         if (!modal) return;
 
         modal.style.display = 'none';
@@ -164,17 +292,26 @@ document.addEventListener('DOMContentLoaded', () => {
         currentVideo = '';
 
         delete modal.dataset.currentMovie;
+
+        // Limpiar parámetros de la dirección
+        if (actualizarHistorial) {
+            actualizarURL(null, false, 'replace');
+        }
     }
 
-    closeModalBtn?.addEventListener('click', cerrarModal);
+    closeModalBtn?.addEventListener('click', () => {
+        cerrarModal();
+    });
 
     window.addEventListener('click', event => {
+
         if (event.target === modal) {
             cerrarModal();
         }
     });
 
     window.addEventListener('keydown', event => {
+
         if (
             event.key === 'Escape' &&
             modal?.style.display === 'flex'
@@ -188,7 +325,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
 
     function crearTarjeta(p) {
+
         const card = document.createElement('div');
+
         card.className = 'movie-card';
         card.dataset.movieId = p.id;
 
@@ -207,6 +346,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Información
         const overlay = document.createElement('div');
+
         overlay.className = 'movie-overlay';
 
         const title = document.createElement('h3');
@@ -216,9 +356,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Botones
         const actions = document.createElement('div');
+
         actions.className = 'card-actions';
 
         const playButton = document.createElement('button');
+
         playButton.type = 'button';
         playButton.className = 'playCard';
         playButton.dataset.action = 'play';
@@ -226,12 +368,14 @@ document.addEventListener('DOMContentLoaded', () => {
         playButton.setAttribute('aria-label', 'Ver información');
 
         const likeButton = document.createElement('button');
+
         likeButton.type = 'button';
         likeButton.className = 'likeCard';
         likeButton.dataset.action = 'like';
         likeButton.textContent = `👍 ${movieVotes[p.id].like}`;
 
         const dislikeButton = document.createElement('button');
+
         dislikeButton.type = 'button';
         dislikeButton.className = 'dislikeCard';
         dislikeButton.dataset.action = 'dislike';
@@ -244,6 +388,7 @@ document.addEventListener('DOMContentLoaded', () => {
         );
 
         overlay.append(title, actions);
+
         card.append(img, overlay);
 
         return card;
@@ -254,6 +399,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
 
     function actualizarVoto(id, tipo) {
+
         const votos = movieVotes[id];
 
         if (!votos) return;
@@ -262,12 +408,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         guardarVotos();
 
-        // Actualizar solamente la tarjeta afectada.
+        // Actualizar solamente la tarjeta afectada
         const card = [...moviesContainer.children].find(
             element => element.dataset.movieId === id
         );
 
         if (card) {
+
             const button = card.querySelector(
                 tipo === 'like' ? '.likeCard' : '.dislikeCard'
             );
@@ -278,8 +425,9 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
-        // Actualizar el modal si corresponde.
+        // Actualizar el modal si corresponde
         if (modal?.dataset.currentMovie === id) {
+
             const count = document.getElementById(
                 tipo === 'like' ? 'likeCount' : 'dislikeCount'
             );
@@ -291,18 +439,20 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     moviesContainer.addEventListener('click', event => {
+
         const card = event.target.closest('.movie-card');
 
         if (!card) return;
 
         const id = card.dataset.movieId;
-        const pelicula = peliculas.find(p => p.id === id);
+        const pelicula = moviesById.get(id);
 
         if (!pelicula) return;
 
         const button = event.target.closest('button[data-action]');
 
         if (button) {
+
             event.stopPropagation();
 
             const action = button.dataset.action;
@@ -344,7 +494,23 @@ document.addEventListener('DOMContentLoaded', () => {
         loadMoreButton
     );
 
+    const observer = 'IntersectionObserver' in window
+        ? new IntersectionObserver(entries => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+                    cargarSiguienteLote();
+                }
+            });
+
+        }, {
+            rootMargin: '700px'
+        })
+        : null;
+
     function actualizarBotonCarga() {
+
         const restantes = resultadosActuales.length - posicion;
 
         loadMoreButton.hidden = restantes <= 0;
@@ -360,6 +526,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function cargarSiguienteLote() {
+
         if (posicion >= resultadosActuales.length) return;
 
         const fragment = document.createDocumentFragment();
@@ -370,6 +537,7 @@ document.addEventListener('DOMContentLoaded', () => {
         );
 
         for (; posicion < limite; posicion++) {
+
             const pelicula = resultadosActuales[posicion];
 
             fragment.appendChild(crearTarjeta(pelicula));
@@ -379,18 +547,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         actualizarBotonCarga();
     }
-
-    const observer = 'IntersectionObserver' in window
-        ? new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    cargarSiguienteLote();
-                }
-            });
-        }, {
-            rootMargin: '700px'
-        })
-        : null;
 
     loadMoreButton.addEventListener(
         'click',
@@ -402,6 +558,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
 
     function mostrarPeliculas(lista) {
+
         resultadosActuales = lista;
 
         posicion = 0;
@@ -414,8 +571,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (lista.length === 0) {
+
             loadMoreButton.hidden = true;
+
             observer?.unobserve(loadMoreButton);
+
             return;
         }
 
@@ -431,17 +591,23 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
 
     function obtenerResultados() {
+
         const texto = searchInput?.value.trim() || '';
 
         let resultados;
 
         if (!texto) {
+
             resultados = peliculas;
+
         } else if (fuse) {
+
             resultados = fuse.search(texto).map(
                 resultado => resultado.item
             );
+
         } else {
+
             const termino = texto.toLowerCase();
 
             resultados = peliculas.filter(p =>
@@ -455,6 +621,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         if (generoActivo) {
+
             resultados = resultados.filter(p =>
                 p.genero.includes(generoActivo)
             );
@@ -468,9 +635,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function debounce(callback, delay) {
+
         let timeout;
 
         return function () {
+
             clearTimeout(timeout);
 
             timeout = setTimeout(callback, delay);
@@ -495,12 +664,14 @@ document.addEventListener('DOMContentLoaded', () => {
     ].sort();
 
     generos.forEach(genero => {
+
         const button = document.createElement('button');
 
         button.type = 'button';
         button.textContent = genero;
 
         button.addEventListener('click', () => {
+
             generoActivo = genero;
 
             if (searchInput) {
@@ -518,6 +689,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     allGenres?.addEventListener('click', () => {
+
         generoActivo = null;
 
         if (searchInput) {
@@ -532,6 +704,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     genreBtn?.addEventListener('click', () => {
+
         if (!genreDropdown) return;
 
         genreDropdown.style.display =
@@ -547,43 +720,81 @@ document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('likeBtn')?.addEventListener(
         'click',
         () => {
+
             const id = modal.dataset.currentMovie;
 
-            if (id) actualizarVoto(id, 'like');
+            if (id) {
+                actualizarVoto(id, 'like');
+            }
         }
     );
 
     document.getElementById('dislikeBtn')?.addEventListener(
         'click',
         () => {
+
             const id = modal.dataset.currentMovie;
 
-            if (id) actualizarVoto(id, 'dislike');
+            if (id) {
+                actualizarVoto(id, 'dislike');
+            }
         }
     );
 
     // ==========================================
-    // REPRODUCCIÓN DIFERIDA
+    // REPRODUCCIÓN
     // ==========================================
 
     playBtn?.addEventListener('click', () => {
-        if (!currentVideo) {
-            alert(
-                'Esta película no tiene un enlace de reproducción disponible.'
-            );
+        reproducirPelicula(true);
+    });
+
+    // ==========================================
+    // RESTAURAR DESDE LA URL
+    // ==========================================
+
+    function restaurarDesdeURL() {
+
+        const params = new URLSearchParams(window.location.search);
+
+        const movieId = params.get('id');
+        const play = params.get('play') === '1';
+
+        // Si no hay ID, mostrar catálogo
+        if (!movieId) {
+
+            cerrarModal(false);
+
             return;
         }
 
-        if (window.ShareFilmsOptimizer) {
-            ShareFilmsOptimizer.play(currentVideo);
-        } else if (player) {
-            player.src = currentVideo;
+        // Buscar película
+        const pelicula = moviesById.get(movieId);
+
+        if (!pelicula) {
+
+            console.warn('No se encontró la película:', movieId);
+
+            cerrarModal(false);
+
+            return;
         }
 
-        player?.scrollIntoView({
-            behavior: 'smooth',
-            block: 'center'
+        // Abrir modal y, si corresponde, reproducir
+        abrirModal(pelicula, {
+            actualizarHistorial: false,
+            reproducir: play
         });
+    }
+
+    // ==========================================
+    // NAVEGACIÓN DEL NAVEGADOR
+    // ==========================================
+
+    window.addEventListener('popstate', () => {
+
+        restaurarDesdeURL();
+
     });
 
     // ==========================================
@@ -592,7 +803,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     mostrarPeliculas(peliculas);
 
+    // Comprobar si la página recibió un enlace compartido
+    restaurarDesdeURL();
+
     console.log('Share Films optimizado.');
     console.log('Películas disponibles:', peliculas.length);
     console.log('Carga inicial:', BATCH_SIZE);
+
 });
