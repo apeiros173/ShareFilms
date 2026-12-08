@@ -6,6 +6,7 @@ const SERIES = [
     image: "series/What-If-TP1.webp",
     post:"series/What-If-TP1-post.webp",
     genres: ["Animación"],
+    continuacion:"whatif2",
     episodes: [
     {
       id: "episode-1",
@@ -78,7 +79,7 @@ const SERIES = [
       thumb: "series/What-If-TP1-EP9.webp",
       image: "series/What-If-TP1-EP9.webp",
       drive: "https://drive.google.com/file/d/1GJlvEwDbRPHvswRCi417xxGFSScq_Sb2/preview"
-    }
+    },
   ]
 },
   {
@@ -167,9 +168,10 @@ const SERIES = [
     id: "scissor-seven-TP1",
     title: "Scissors Seven Temporada 1",
     year: 2018,
-    image: "series/scissor-seven-TP1.jpg",
+    image: "series/scissor-seven-TP1.webp",
     post: "series/scissor-seven-tp-1-poster.webp",
     genres: ["Anime","Acción","Animación","Comedia"],
+    continuacion:"scissor-seven-TP2",
     episodes: [
     {
       id: "episode-1",
@@ -980,29 +982,32 @@ const SERIES = [
       {
         id: "episode-1",
         n: 1,
-        name: "Pase a mi despacho | No Disponible",
+        name: "Pase a mi despacho",
         description:"El investigador privado Ben Reilly es contratado para rastrear a un individuo superpoderoso, Silvermane. Nadie sabe que Reilly fue, hasta cinco años, el superhéroe de la ciudad conocido como la Araña y tiene poderes propios.",
         thumb: "series/spider-noir-tp1-ep1.webp",
         image: "series/spider-noir-tp1-ep1.webp",
-        drive: ""
+        drive: "https://drive.google.com/file/d/1UBmolJiDaFqTnmkb1lHGyV_3dyxhWqZ7/preview",
+        estreno: "maraton"
       },
       {
         id: "episode-2",
         n: 2,
-        name: "Actua Con Cautela | No Disponible",
+        name: "Actua Con Cautela",
         description:"Silvermane está tratando de averiguar quién contrató a Addison para matarlo. Cat contrata a Ben para encontrar a Flint. Robbie va a ver a la viuda de Addison, y los hombres de Silvermane hacen una visita a Janet en la oficina.",
         thumb: "series/spider-noir-tp1-ep2.webp",
         image: "series/spider-noir-tp1-ep2.webp",
-        drive: ""
+        drive: "https://drive.google.com/file/d/18awLi7JzPqb0YoBC-qKWb8TcdCQfHySS/preview",
+        estreno:"maraton"
       },
       {
         id: "episode-3",
         n: 3,
-        name: "Emboscada | No Disponible",
+        name: "Emboscada",
         description:"Mientras más rápido lo demuestres, más rápido morirá.",
         thumb: "series/spider-noir-tp1-ep3.webp",
         image: "series/spider-noir-tp1-ep3.webp",
-        drive: ""
+        drive: "",
+        estreno:"maraton"
       },
       {
         id: "episode-4",
@@ -1183,7 +1188,7 @@ const SERIES = [
     keywords:[
       "Niwatori Fighter"
     ],
-    image: "series/niwatori-fighter.avif",
+    image: "series/image/niwatori-fighter.webp",
     video: "trailers/clip/welcome-to-derry.mp4",
     post: "series/niwatori-fighter.avif",
     genres: ["Anime","Animación"],
@@ -1392,18 +1397,20 @@ const SERIES = [
       {
         id: "episode-9",
         n: 9,
-        name: "Próximamente: 30/Noviembre/2026 | No Disponible",
-        description:"",
+        name: "La bruja y la celebración de la boda",
+        description:"Entre regalos inesperados y festejos reales, Rose descubre que salir de casa tiene sus sorpresas.",
         thumb: "series/.webp",
-        image: "posters/no-disponible-cat.png",
-        drive: ""
+        thumb: "series/witch-crush-love-potion-ep9.webp",
+        image: "series/witch-crush-love-potion-ep9.webp",
+        drive: "https://drive.google.com/file/d/1s6Kw85szTEsP0_fWUPNXS9xlyWZ9v9YI/preview",
+        estreno:"maraton"
       },
       {
         id: "episode-10",
         n: 10,
         name: "Próximamente: 07/Diciembre/2026 | No Disponible",
         description:"",
-        thumb: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
         image: "posters/no-disponible-cat.png",
         drive: ""
       },
@@ -1412,7 +1419,7 @@ const SERIES = [
         n: 11,
         name: "Próximamente: 14/Diciembre/2026 | No Disponible",
         description:"",
-        thumb: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
         image: "posters/no-disponible-cat.png",
         drive: ""
       },
@@ -1438,7 +1445,6 @@ const SERIES = [
     ],
     image: "series/image/kanokari-tp1.webp",
     video: "trailers/clip/Rent-a-Girlfriend.mp4",
-    estreno: "maraton",
     post: "series/Rent-a-Girlfriend.webp",
     genres: ["Anime","Animación","Comedia","Romance","Shounen"],
     episodes: [
@@ -1446,199 +1452,109 @@ const SERIES = [
         id: "episode-1",
         n: 1,
         name: "Novia de Alquiler",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya es un joven de 20 años que tiene novia... tenía. Desesperado, recurre a un servicio de novias de alquiler y conoce a Chizuru.",
+        thumb: "series/kanokari-tp1/kanokari-ep1.webp",
+        image: "series/kanokari-tp1/kanokari-ep1.webp",
         drive: "https://drive.google.com/file/d/15Bl3StpD14Itz7EDmNoCzg0Z5SyZDtOW/preview"
       },
       {
         id: "episode-2",
         n: 2,
         name: "Exnovia y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya deberá decirle ahora a todo el mundo que ha roto con Chizuru, pero no se ve capaz de hacerlo. Y llega Mami, la ex de Kazuya, para enredar más aún.",
+        thumb: "series/kanokari-tp1/kanokari-ep2.webp",
+        image: "series/kanokari-tp1/kanokari-ep2.webp",
         drive: "https://drive.google.com/file/d/1s1GbeDAMPIXHGPiicWa7oiyX5r0uBlR_/preview"
       },
       {
         id: "episode-3",
         n: 3,
         name: "Playa y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya va a la playa con sus amigos tras esquivar las insinuaciones de que debería invitar a su novia, ¡pero entonces aparece Chizuru con sus amigas en la misma playa! Por suerte, con lentes nadie la reconoce, pero pronto se complica todo, en especial con la presencia de Mami.",
+        thumb: "series/kanokari-tp1/kanokari-ep3.webp",
+        image: "series/kanokari-tp1/kanokari-ep3.webp",
         drive: "https://drive.google.com/file/d/1wYeiTVq9nV_sUHgpPod1DuO7UDm1PMxE/preview"
       },
       {
         id: "episode-4",
         n: 4,
         name: "Amigo y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Los encantos de Mami hacen que Kazuya se sienta cada vez más confundido y cree que tiene alguna oportunidad con ella, pero ¿qué pensará Mami en realidad?",
+        thumb: "series/kanokari-tp1/kanokari-ep4.webp",
+        image: "series/kanokari-tp1/kanokari-ep4.webp",
         drive: "https://drive.google.com/file/d/1XgR41yCwFwGbItw-Wb_CtqRs48C0ARvL/preview"
       },
       {
         id: "episode-5",
         n: 5,
         name: "Aguas Termales y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Después del incidente de la playa, Kazuya acompaña a su abuela a unas aguas termales. Pero, para su sorpresa, no va a estar solo con ella.",
+        thumb: "series/kanokari-tp1/kanokari-ep5.webp",
+        image: "series/kanokari-tp1/kanokari-ep5.webp",
         drive: "https://drive.google.com/file/d/13eVjqKRoigjskLvb3KkVcjUT3MtPvRTn/preview"
       },
       {
         id: "episode-6",
         n: 6,
         name: "Novia y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya y Chizuru van a seguir fingiendo que son pareja. Un día, un amigo de Kazuya aparece y dice que tiene novia y que tengan una cita doble. ¿Cómo es posible?",
+        thumb: "series/kanokari-tp1/kanokari-ep6.webp",
+        image: "series/kanokari-tp1/kanokari-ep6.webp",
         drive: "https://drive.google.com/file/d/1JI-2gmVCYEsMpaS2IqesQXbIgJR1muXQ/preview"
       },
       {
         id: "episode-7",
         n: 7,
         name: "Novia Temporal y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"El secreto de Chizuru y Kazuya corre peligro debido a la aparición de Ruka, quien lo descubre en cuestión de minutos. ¿Qué pueden hacer ahora para evitar que se filtre?",
+        thumb: "series/kanokari-tp1/kanokari-ep7.webp",
+        image: "series/kanokari-tp1/kanokari-ep7.webp",
         drive: "https://drive.google.com/file/d/1JI-2gmVCYEsMpaS2IqesQXbIgJR1muXQ/preview"
       },
       {
         id: "episode-8",
         n: 8,
         name: "Navidad y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Mientras nuestro protagonista intenta lidiar con su nueva relación supuestamente ficticia con Ruka, llega otra solitaria Navidad. Paseando por la ciudad ve a Mizuhara muy arreglada ¿y en una cita? ¿Es un cliente? ¡¿O es su novio?!",
+        thumb: "series/kanokari-tp1/kanokari-ep8.webp",
+        image: "series/kanokari-tp1/kanokari-ep8.webp",
         drive: "https://drive.google.com/file/d/1iosLZvmLSVOnUgK8eQnwY0svEMSZwLYZ/preview"
       },
       {
         id: "episode-9",
         n: 9,
         name: "Mentiras y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Ruka está completamente decidida a acabar con la relación de Chizuru y Kazuya ahora que sabe cuál es la realidad.",
+        thumb: "series/kanokari-tp1/kanokari-ep9.webp",
+        image: "series/kanokari-tp1/kanokari-ep9.webp",
         drive: "https://drive.google.com/file/d/1mez9pcRQQ5zJ-OblT4Zs5czNq-Q_afDG/preview"
       },
       {
         id: "episode-10",
         n: 10,
         name: "La Novia de Mi Amigo",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya sabe que Shun está destrozado desde que se supo lo de Ruka, su novia de alquiler. Por ese motivo decide tomar medidas drásticas.",
+        thumb: "series/kanokari-tp1/kanokari-ep10.webp",
+        image: "series/kanokari-tp1/kanokari-ep10.webp",
         drive: "https://drive.google.com/file/d/1sQrvAoKYYwnYCuCqjz497R1A5oj5EmoX/preview"
       },
       {
         id: "episode-11",
         n: 11,
         name: "Verdad y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya acude a su cita con Sumi, la amiga de Mizuhara y por la que le pidió un favor. Es una chica tímida, pero buena y que se esfuerza mucho.",
+        thumb: "series/kanokari-tp1/kanokari-ep11.webp",
+        image: "series/kanokari-tp1/kanokari-ep11.webp",
         drive: "https://drive.google.com/file/d/17_dDTN1XcqIFNKNQ2CGazP_dyDzmOLK-/preview"
       },
       {
         id: "episode-12",
         n: 12,
         name: "Declaración y Novia",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        description:"Kazuya intenta tomar las riendas de su vida amorosa y se plantea iniciar una relación seria con Ruka, pero entonces descubre que Mami ha descubierto que Chizuru es una novia de alquiler.",
+        thumb: "series/kanokari-tp1/kanokari-ep12.webp",
+        image: "series/kanokari-tp1/kanokari-ep12.webp",
         drive: "https://drive.google.com/file/d/1WbHzySN5zDffciM0Mr8whbL4iERZYTbG/preview"
-      }
-    ]
-  },
-  {
-    id: "kono-subarashii-sekai-ni-shukufuku-wo!",
-    title: "Konosuba: Un Mundo Maravilloso | Próximamente: 30 de Noviembre",
-    year: 2016,
-    keywords:[
-      "Kazuma",
-      "konosuba god's blessing on this wonderful world",
-      "konosuba",
-      "Kono Subarashii Sekai ni Shukufuku wo!"
-    ],
-    image: "series/image/konosuba-tp1.webp",
-    video: "trailers/clip/.mp4",
-    post: "series/konosuba.webp",
-    genres: ["Anime"],
-    episodes: [
-      {
-        id: "episode-1",
-        n: 1,
-        name: "¡La diosa autoproclamada y la reencarnación en otro mundo! | No Disponible",
-        description:"Kazuma Satou es un chico de preparatoria otaku y hikikomori que no suele salir de casa, pero cuando lo hace, un fatídico (y ridículo) accidente acaba con su vida. En el otro mundo aparece una diosa ante él y le propone comenzar de nuevo su vida en un mundo de magia y espada, pero las condiciones son un tanto peculiares...",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
-        drive: ""
-      },
-      {
-        id: "episode-2",
-        n: 2,
-        name: "¡Una explosión de chuunibyou! | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-3",
-        n: 3,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: 
-        ""
-      },
-      {
-        id: "episode-4",
-        n: 4,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-5",
-        n: 5,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-6",
-        n: 6,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-7",
-        n: 7,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-8",
-        n: 8,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
       }
     ]
   },
@@ -1653,7 +1569,7 @@ const SERIES = [
       "Kono Subarashii Sekai ni Shukufuku wo!"
     ],
     image: "series/image/kono-subarashii-sekai-ni-bakuen-wo.webp",
-    video: "trailers/clip/.mp4",
+    video: "trailers/clip/AQUA X KAZUMA _core _anime _kazuma _aqua _konosuba(MP4).mp4",
     post: "series/konosuba-an-explosion-on-this-wonderful-world.avif",
     genres: ["Anime","Animación"],
     episodes: [
@@ -1662,8 +1578,8 @@ const SERIES = [
         n: 1,
         name: " | No Disponible",
         description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/megumin/episodio-1.webp",
+        image: "series/megumin/episodio-1.webp",
         drive: ""
       },
       {
@@ -1733,10 +1649,127 @@ const SERIES = [
     ]
   },
   {
+    id: "kono-subarashii-sekai-ni-shukufuku-wo!",
+    title: "Konosuba: Un Mundo Maravilloso",
+    year: 2016,
+    estreno:"maraton",
+    keywords:[
+      "Kazuma",
+      "konosuba god's blessing on this wonderful world",
+      "konosuba",
+      "Kono Subarashii Sekai ni Shukufuku wo!"
+    ],
+    image: "series/image/konosuba-tp1.webp",
+    video: "trailers/clip/AQUA X KAZUMA _core _anime _kazuma _aqua _konosuba(MP4).mp4",
+    post: "series/konosuba.webp",
+    genres: ["Anime","Comedia","Humorístico"],
+    episodes: [
+      {
+        id: "episode-1",
+        n: 1,
+        name: "¡La diosa autoproclamada y la reencarnación en otro mundo!",
+        description:"Kazuma Satou es un chico de preparatoria otaku y hikikomori que no suele salir de casa, pero cuando lo hace, un fatídico (y ridículo) accidente acaba con su vida. En el otro mundo aparece una diosa ante él y le propone comenzar de nuevo su vida en un mundo de magia y espada, pero las condiciones son un tanto peculiares...",
+        thumb: "series/konosuba-tp1/episodio-1.webp",
+        image: "series/konosuba-tp1/episodio-1.webp",
+        drive: "https://drive.google.com/file/d/1k8y87nX4HcoP9eQeu8y3x7YeAAf4VXSy/preview"
+      },
+      {
+        id: "episode-2",
+        n: 2,
+        name: "¡Una explosión de chuunibyou!",
+        description:"Aqua y Kazuma necesitan formar un grupo para acabar con monstruos básicos, con lo que ponen un anuncio para buscar nuevos miembros. Todo parece ir bien cuando aparece una poderosa archimaga experta en magia explosiva, la más poderosa de todas las magias. Pero ¿por qué quiere unirse a un grupo de novatos?",
+        thumb: "series/konosuba-tp1/episodio-2.webp",
+        image: "series/konosuba-tp1/episodio-2.webp",
+        drive: "https://drive.google.com/file/d/1g3OlT9t2BQGvY3Xapruvjp0EE8P1wdEV/preview"
+      },
+      {
+        id: "episode-3",
+        n: 3,
+        name: "¡Con un tesoro en la mano derecha!",
+        description:"Una nueva mujer se acerca al grupo de Aqua y Kazuma, y aunque es una paladín, parece ser que no va a dar más que problemas. Kazuma la rechaza, pero ella intentará demostrarle que puede ser útil al grupo.",
+        thumb: "series/konosuba-tp1/episodio-3.webp",
+        image: "series/konosuba-tp1/episodio-3.webp",
+        drive: "https://drive.google.com/file/d/1I6ZKSaGbnccoXptvtTD3hsPzGQliislL/preview"
+      },
+      {
+        id: "episode-4",
+        n: 4,
+        name: "¡Magia explosiva contra un enemigo formidable!",
+        description:"Un general del ejército del Rey Demonio se instala cerca de la ciudad y por un tiempo no habrá misiones de bajo nivel, así que los protagonistas pasan su tiempo con otras ocupaciones. Megumin pide a Kazuma que la acompañe a practicar a diario su magia explosiva, porque en el fondo, ¿quién la cargaría de vuelta a la ciudad si fuera sola?",
+        thumb: "series/konosuba-tp1/episodio-4.webp",
+        image: "series/konosuba-tp1/episodio-4.webp",
+        drive: "https://drive.google.com/file/d/1f3e6IGignyFR1rap46_jlNAMzrVQsnV0/preview"
+      },
+      {
+        id: "episode-5",
+        n: 5,
+        name: "¡El precio de esta espada maldita!",
+        description:"Aunque no hay misiones de nivel bajo, los protagonistas deciden buscar una misión con la que ganar dinero aunque sea más complicada. La aparición de otro enviado por Aqua a este mundo complicará las cosas, puesto que retará en duelo a Kazuma estando mucho mejor equipado que él.",
+        thumb: "series/konosuba-tp1/episodio-5.webp",
+        image: "series/konosuba-tp1/episodio-5.webp",
+        drive: "https://drive.google.com/file/d/18iTnU7lvD5BstJrvFJvvuYtetRNEQKb3/preview"
+      },
+      {
+        id: "episode-6",
+        n: 6,
+        name: "¡El final de esta pelea sin sentido!",
+        description:"El Dullahan regresa a la ciudad para vengarse de Kazuma y de sus compañeras, a quienes considera una deshonra porque no fueron a vengar la supuesta muerte de Darkness.",
+        thumb: "series/konosuba-tp1/episodio-6.webp",
+        image: "series/konosuba-tp1/episodio-6.webp",
+        drive: "https://drive.google.com/file/d/1YU8kaNi45OiVUrZOSzSQZs6IAWfkSZ1H/preview"
+      },
+      {
+        id: "episode-7",
+        n: 7,
+        name: "¡Una segunda muerte en la estación gélida!",
+        description:"Se acerca el invierno, y unos aventureros sin dinero tienen pocas posibilidades de sobrevivir a su crudeza. Una misión que parecerá sencilla en un principio se convertirá en un punto de inflexión para Azuma.",
+        thumb: "series/konosuba-tp1/episodio-7.webp",
+        image: "series/konosuba-tp1/episodio-7.webp",
+        drive: "https://drive.google.com/file/d/19cZjUdkXvfx_mYD8w9ppeffeviQZh3z8/preview"
+      },
+      {
+        id: "episode-8",
+        n: 8,
+        name: "¡Una mano caritativa para el grupo que no podrá sobrevivir al invierno!",
+        description:"Kazuma quiere aprender una nueva habilidad de Wiz, la reina de los no muertos que regenta un local de té, pero los problemas de su relación con Aqua lo complican todo. Un golpe de suerte podría suponer una forma de superar el invierno para los protagonistas.",
+        thumb: "series/konosuba-tp1/episodio-8.webp",
+        image: "series/konosuba-tp1/episodio-8.webp",
+        drive: "https://drive.google.com/file/d/1MrQ8FedvvAwbiUNGQLsxY85lMqMQ6TTM/preview"
+      },
+      {
+        id: "episode-9",
+        n: 9,
+        name: "¡Bendito sea este local maravilloso!",
+        description:"Kazuma acude a un local en el que contrata a las súcubos para que esa noche le hagan tener un maravilloso sueño erótico a su gusto.",
+        thumb: "series/konosuba-tp1/episodio-9.webp",
+        image: "series/konosuba-tp1/episodio-9.webp",
+        drive: "https://drive.google.com/file/d/13p2Y8yqAnJF5wPUMtOVFG7DGJYS0glbD/preview"
+      },
+      {
+        id: "episode-10",
+        n: 10,
+        name: "¡Una última llama para esta fortaleza absurda!",
+        description:"La aparición de Destructor, la fortaleza antigua fuera de control, amenaza la ciudad. El equipo de Kazuma trazará un plan para intentar detenerla, pero las esperanzas son pocas y la dificultad, mucha.",
+        thumb: "series/konosuba-tp1/episodio-10.webp",
+        image: "series/konosuba-tp1/episodio-10.webp",
+        drive: "https://drive.google.com/file/d/1TQJcvrwCb0ujpwiOfkzJKxF2bdr2pa_T/preview"
+      },
+      {
+        id: "episode-ova",
+        n: 11,
+        name: "Ova: ¡Bendita sea esta gargantilla maravillosa!",
+        description:"Kazuma y el resto visitan a Wiz solo para que Kazuma acabe colocándose una misteriosa gargantilla que no se retira, ¡e incluso lo matará si no consigue cumplir cierta condición!",
+        thumb: "series/konosuba-tp1/episodio-ova.webp",
+        image: "series/konosuba-tp1/episodio-ova.webp",
+        drive: "https://drive.google.com/file/d/1TJVHYPnCvBPaBefJS9MAa6X3IP4SGs7S/preview"
+      }
+    ]
+  },
+  {
     id: "undead-unluck",
     title: "Undead Unluck! | Próximamente: 20 de Diciembre",
     year: 2023,
-    image: "series/undead-unluck.webp",
+    image: "series/image/undead-unluck.webp",
     video: "trailers/clip/.mp4",
     post: "series/undead-unluck.webp",
     genres: ["Anime","Animación"],
@@ -1902,7 +1935,7 @@ const SERIES = [
   },
   {
     id: "kimetsu-no-yaiba",
-    title: "Demon Slayer: Kimetsu No Yaiba - Arco de la resolución inquebrantable de Tanjiro Kamado | Estreno: Mañana",
+    title: "Demon Slayer: Kimetsu No Yaiba - Arco de la resolución inquebrantable de Tanjiro Kamado",
     year: 2019,
     image: "series/image/demon-slayer-tp1.webp",
     video: "trailers/clip/.mp4",
@@ -2032,8 +2065,8 @@ const SERIES = [
         n: 14,
         name: "La casa del blasón de glicinias",
         description:"Tanjiro enfrenta al nuevo cazador de demonios con el que se encuentran, quien con su velocidad, forma de moverse y aspecto, parece más un animal salvaje que un ser humano.",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep14.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep14.webp",
         drive: "https://drive.google.com/file/d/1qX__BRr80i1Vvzb2aBkllEJgXgdKRPvc/preview"
       },
       {
@@ -2041,8 +2074,8 @@ const SERIES = [
         n: 15,
         name: "El monte Natagumo",
         description:"Nuestros tres cazadores de demonios reciben un aviso para ir al nornoreste como nuevo destino, donde encontrarán una tenebrosa montaña en la que encuentran a otro cazador que los pone al tanto de la peliaguda situación.",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep15.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep15.webp",
         drive: "https://drive.google.com/file/d/1GdwmOUBg5YQkrEnkg38hyK9_XQMtQylB/preview"
       },
       {
@@ -2050,8 +2083,8 @@ const SERIES = [
         n: 16,
         name: "Que otro vaya al frente | No Disponible",
         description:"Tanjiro e Inosuke pelean en el bosque contra los cazadores de demonios controlados por los hilos, pero son fuertes y matarlos cuando no son culpables de nada no es la mejor opción. Colaborar es la única opción para tener alguna posibilidad de sobrevivir.",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep16.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep16.webp",
         drive: "https://drive.google.com/file/d/18ZPsQ0Qe0s8mC6SvTQfwbpfUqOUmhKi_/preview"
       },
       {
@@ -2059,8 +2092,8 @@ const SERIES = [
         n: 17,
         name: " Domina una única cosa",
         description:"Zenitsu sigue buscando a sus compañeros por la montaña, cada vez más asustado y cansado de la situación, cuando una terrorífica araña sale a su paso. Lo peor es que el enfrentamiento parecía decidido desde antes incluso de encontrarse con su enemigo...",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep17.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep17.webp",
         drive: "https://drive.google.com/file/d/1pOiKrAPp4HhnFZBSS3mw9VWTJ_P-qmwC/preview"
       },
       {
@@ -2068,8 +2101,8 @@ const SERIES = [
         n: 18,
         name: "Lazos simulados",
         description:"Tanjiro e Inosuke se dividen para enfrentar a diferentes demonios, aunque igual de poderosos. Ninguno está en buena situación, pero entonces aparece alguien en el bosque.",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep18.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep18.webp",
         drive: "https://drive.google.com/file/d/1zS8zeKmmxISNJjQCTamWoiMagdqRYdxM/preview"
       },
       {
@@ -2077,71 +2110,71 @@ const SERIES = [
         n: 19,
         name: "Dios del fuego",
         description:"Tanjiro enfrenta al hermano menor de las arañas, quien resulta ser mucho más poderoso de lo que él creía, puesto que es una de las Lunas Demoníacas. Eso sí, el demonio encontrará en la batalla algo que desea con toda su alma.",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep19.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep19.webp",
         drive: "https://drive.google.com/file/d/1zS8zeKmmxISNJjQCTamWoiMagdqRYdxM/preview"
       },
       {
         id: "episode-20",
         n: 20,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "Una familia unida a la fuerza",
+        description:"Tanjiro descubre con terror que su enfrentamiento no había acabado como él pensaba.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep20.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep20.webp",
         drive: "https://drive.google.com/file/d/1rNuNv2POGw5x7TdTCQ1bwym3X0gwWS3v/preview"
       },
       {
         id: "episode-21",
         n: 21,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "Violando las normas",
+        description:"La aparición de dos Pilares salva a Tanjiro, pero cuando se descubre que Nezuko es un demonio, la hermana de nuestro protagonista pasa a ser el objetivo de los mismos... aunque por diferentes motivos.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep21.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep21.webp",
         drive: "https://drive.google.com/file/d/1jxw-O8d9IS-1x3ybEHjzdB155AlNdKD4/preview"
       },
       {
         id: "episode-22",
         n: 22,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "El patrón",
+        description:"Tanjiro acaba ante los Pilares, quienes pretenden juzgarlo por el hecho de ser un asesino de demonios que viaja con uno. El consenso parece general y todos están dispuestos a castigar e incluso matar al protagonista, pero su patrón puede algo tener que decir.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep22.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep22.webp",
         drive: "https://drive.google.com/file/d/1MiI3qDJa1fXWtkL59EE1B3tTAaJmhly0/preview"
       },
       {
         id: "episode-23",
         n: 23,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "Reunión de los Pilares",
+        description:"Los Pilares y el Patrón finalizan el juicio de Nezuko y Tanjiro, y con las conclusiones en la mano, deben tomar una decisión.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep23.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep23.webp",
         drive: "https://drive.google.com/file/d/1JckGoxXjiDcSsdCMaCReLHe-2wviaiCA/preview"
       },
       {
         id: "episode-24",
         n: 24,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "Entrenamiento restaurador",
+        description:"Habiendo acabado malheridos, nuestros protagonistas se recuperan a mejor o peor ritmo como buenamente pueden, pero mientras tanto tendrán que pasar por el entrenamiento restaurador de Kocho, el cual parece durísimo.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep24.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep24.webp",
         drive: "https://drive.google.com/file/d/1pVGBpaeMlqO1g6W4wI8GL3Lw8Id6NGLY/preview"
       },
       {
         id: "episode-25",
         n: 25,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "Kanao Tsuyuri",
+        description:"Tanjiro sigue entrenando para dominar la respiración de concentración completa mientras sus compañeros observan desde la distancia.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep25.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep25.webp",
         drive: "https://drive.google.com/file/d/1YxRdglCJc4nED3wySaYgygwibeI-x-GQ/preview"
       },
       {
         id: "episode-26",
         n: 26,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        name: "Una Nueva Misión",
+        description:"Mientras Tanjiro y sus compañeros se preparan para una nueva misión ahora que se recuperaron, Kibutsuji hace limpieza en su organización de la forma más cruel posible.",
+        thumb: "series/demon-slayer-tp1/demon-slayer-ep26.webp",
+        image: "series/demon-slayer-tp1/demon-slayer-ep26.webp",
         drive: "https://drive.google.com/file/d/1EBK3EvpG_l40i1lPU1zEKrPLNrrwqnjO/preview"
       }
     ]
@@ -2237,7 +2270,7 @@ const SERIES = [
     id: "avatar_seven-havens",
     title: "Avatar: Los Siete Refugios | Próximamente: 15 de Enero",
     year: 2026,
-    image: "series/avatar_seven-havens.webp",
+    image: "series/avatar-seven-havens/avatar_seven-havens.webp",
     video: "trailers/clip/.mp4",
     post: "series/avatar_seven-havens.webp",
     genres: ["Animación","Anime"],
@@ -2319,8 +2352,8 @@ const SERIES = [
   },
   {
     id: "love-chunibyo-&-other-desilusions",
-    title: "Love Chunibyo & Other Desilusions | Próximamente: 15 de Enero",
-    year: 20,
+    title: "Love Chunibyo & Other Desilusions | Próximamente: 30 de Enero",
+    year: 2012,
     image: "series/image/love-chunibyo.webp",
     video: "trailers/clip/love-chunibyo-and-other-delusions.mp4",
     post: "series/love-chunibyo.webp",
@@ -2403,14 +2436,101 @@ const SERIES = [
   },
   {
     id: "bocchi-the-rock",
-    title: "Bocchi the Rock! | Próximamente: 15 de Enero",
-    year: 20,
-    image: "series/image/bocchi-the-rock.webp",
+    title: "Bocchi the Rock! | Próximamente: 15 de Febrero",
+    year: 2022,
+    image: "series/bocchi/bocchi-the-rock.webp",
     video: "trailers/clip/bocchi-no-quiere-chambear.mp4",
     post: "series/bocchi-the-rock.webp",
     genres: ["Animación","Anime"],
     keywords:[
       "bocchi the rock"
+    ],
+    episodes: [
+      {
+        id: "episode-1",
+        n: 1,
+        name: " | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: ""
+      },
+      {
+        id: "episode-2",
+        n: 2,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-3",
+        n: 3,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: 
+        ""
+      },
+      {
+        id: "episode-4",
+        n: 4,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-5",
+        n: 5,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-6",
+        n: 6,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-7",
+        n: 7,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-8",
+        n: 8,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      }
+    ]
+  },
+  {
+    id: "ranma-remake",
+    title: "Ranma 1/2 () | Próximamente: 15 de Febrero",
+    year: 2022,
+    image: "series/ranma-remake-T1/ranma-T1.webp",
+    video: "trailers/clip/",
+    post: "series/ranma-remake-T1.webp",
+    genres: ["Animación","Anime"],
+    keywords:[
+      "ranma"
     ],
     episodes: [
       {
