@@ -1,4 +1,3 @@
-
 'use strict';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -65,6 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // =====================================
 
     function createElement(tag, className, text = '') {
+
         const element = document.createElement(tag);
 
         if (className) {
@@ -76,6 +76,48 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         return element;
+    }
+
+    // =====================================
+    // GESTIÓN DE URL
+    // =====================================
+
+    function updateURL(serie = null, episode = null, method = 'push') {
+
+        const url = new URL(window.location.href);
+
+        if (serie) {
+
+            url.searchParams.set('id', serie.id);
+
+            if (episode !== null && episode !== undefined) {
+                url.searchParams.set('ep', episode.n);
+            } else {
+                url.searchParams.delete('ep');
+            }
+
+        } else {
+
+            url.searchParams.delete('id');
+            url.searchParams.delete('ep');
+
+        }
+
+        const state = serie
+            ? {
+                shareSeries: true,
+                serieId: String(serie.id),
+                episodeNumber: episode !== null && episode !== undefined
+                    ? String(episode.n)
+                    : null
+            }
+            : null;
+
+        if (method === 'replace') {
+            history.replaceState(state, '', url);
+        } else {
+            history.pushState(state, '', url);
+        }
     }
 
     // =====================================
@@ -99,20 +141,24 @@ document.addEventListener('DOMContentLoaded', () => {
         // Imagen de portada
         const image = document.createElement('img');
 
-        image.src = serie.image ||serie.post ||  '';
+        image.src = serie.image || serie.post || '';
         image.alt = serie.title;
         image.loading = 'lazy';
         image.decoding = 'async';
 
         image.onerror = () => {
+
             image.onerror = null;
 
-            if (serie.post && image.src !== new URL(serie.post, document.baseURI).href) {
+            if (
+                serie.post &&
+                image.src !== new URL(serie.post, document.baseURI).href
+            ) {
                 image.src = serie.post;
-                } else {
-                     image.remove();
-                       }
-        };;
+            } else {
+                image.remove();
+            }
+        };
 
         // Título
         const title = createElement(
@@ -163,37 +209,128 @@ document.addEventListener('DOMContentLoaded', () => {
 
         seriesContainer.replaceChildren(fragment);
 
-        noResults.hidden = list.length !== 0;
+        if (noResults) {
+            noResults.hidden = list.length !== 0;
+        }
     }
 
     // =====================================
-    // CREAR MODAL
+    // REPRODUCIR EPISODIO
     // =====================================
 
-    function openModal(serie) {
+    function playEpisode(serie, episode, updateHistory = true) {
+
+        if (!episode || !episode.drive) return;
+
+        // Actualizar dirección del navegador
+        if (updateHistory) {
+            updateURL(serie, episode, 'push');
+        }
+
+        const mediaContainer = modalBody.querySelector('.modal-media');
+
+        if (!mediaContainer) return;
+
+        // Crear reproductor
+        const player = document.createElement('iframe');
+
+        player.className = 'modal-iframe';
+        player.src = episode.drive;
+        player.title = `Reproduciendo: ${episode.name || serie.title}`;
+        player.allow = 'autoplay; encrypted-media; picture-in-picture';
+        player.allowFullscreen = true;
+        player.referrerPolicy = 'strict-origin-when-cross-origin';
+
+        // Botón para regresar a la información
+        const backButton = createElement(
+            'button',
+            'player-back-button',
+            'Volver a la información'
+        );
+
+        backButton.type = 'button';
+
+        backButton.addEventListener('click', () => {
+
+            // Eliminar el parámetro del episodio
+            updateURL(serie, null, 'replace');
+
+            // Recuperar la portada
+            const imageLink = mediaContainer.querySelector('.modal-poster-link');
+
+            const image = mediaContainer.querySelector('.modal-poster');
+
+            if (imageLink) {
+                mediaContainer.replaceChildren(imageLink);
+            } else if (image) {
+                mediaContainer.replaceChildren(image);
+            }
+
+        });
+
+        // Mostrar reproductor
+        mediaContainer.replaceChildren(
+            player,
+            backButton
+        );
+    }
+
+    // =====================================
+    // CREAR MODAL Y REPRODUCTOR
+    // =====================================
+
+    function openModal(serie, options = {}) {
+
+        const {
+            updateHistory = true,
+            episodeNumber = null
+        } = options;
+
+        // Actualizar URL al abrir una serie
+        if (updateHistory) {
+            updateURL(serie, null, 'push');
+        }
 
         const fragment = document.createDocumentFragment();
 
-        // Portada
+        // Contenedor de imagen y reproductor
+        const mediaContainer = createElement(
+            'div',
+            'modal-media'
+        );
+
+        // =================================
+        // PORTADA
+        // =================================
+
         const image = document.createElement('img');
 
-        image.src = serie.image || serie.post || '';
+        image.src = serie.post || serie.image || '';
         image.alt = serie.title;
         image.className = 'modal-poster';
         image.loading = 'lazy';
         image.decoding = 'async';
 
         image.onerror = () => {
+
             image.onerror = null;
 
-            if (serie.post && image.src !== new URL(serie.post, document.baseURI).href) {
-                image.src = serie.post;
+            if (
+                serie.image &&
+                image.src !== new URL(serie.image, document.baseURI).href
+            ) {
+                image.src = serie.image;
             } else {
                 image.remove();
             }
         };
 
-        // Título
+        mediaContainer.appendChild(image);
+
+        // =================================
+        // TÍTULO
+        // =================================
+
         const title = createElement(
             'h2',
             'modal-title',
@@ -202,7 +339,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         title.id = 'modalTitle';
 
-        // Información
+        // =================================
+        // INFORMACIÓN
+        // =================================
+
         const information = createElement(
             'p',
             'modal-description',
@@ -215,7 +355,7 @@ document.addEventListener('DOMContentLoaded', () => {
         );
 
         fragment.append(
-            image,
+            mediaContainer,
             title,
             information
         );
@@ -243,7 +383,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         episodes.forEach(episode => {
 
-            const item = createElement('li', 'episode-item');
+            const item = createElement(
+                'li',
+                'episode-item'
+            );
 
             const episodeName = createElement(
                 'span',
@@ -253,26 +396,32 @@ document.addEventListener('DOMContentLoaded', () => {
 
             item.appendChild(episodeName);
 
-            // Enlace de reproducción
+            // Botón para reproducir
             if (episode.drive) {
 
-                const link = createElement(
-                    'a',
+                const playButton = createElement(
+                    'button',
                     'episode-link',
                     'Ver capítulo'
                 );
 
-                link.href = episode.drive;
-                link.target = '_blank';
-                link.rel = 'noopener noreferrer';
+                playButton.type = 'button';
 
-                item.appendChild(link);
+                playButton.addEventListener('click', () => {
+
+                    playEpisode(serie, episode);
+
+                });
+
+                item.appendChild(playButton);
             }
 
             episodesList.appendChild(item);
+
         });
 
         if (episodes.length === 0) {
+
             episodesList.appendChild(
                 createElement(
                     'li',
@@ -284,7 +433,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         fragment.appendChild(episodesList);
 
-        // Renderizar modal
+        // =================================
+        // MOSTRAR MODAL
+        // =================================
+
         modalBody.replaceChildren(fragment);
 
         modal.classList.add('active');
@@ -292,7 +444,27 @@ document.addEventListener('DOMContentLoaded', () => {
 
         document.body.style.overflow = 'hidden';
 
-        closeModalBtn.focus();
+        closeModalBtn?.focus();
+
+        // =================================
+        // REPRODUCCIÓN DIRECTA POR URL
+        // =================================
+
+        if (episodeNumber !== null) {
+
+            const episode = episodes.find(
+                ep => String(ep.n) === String(episodeNumber)
+            );
+
+            if (episode && episode.drive) {
+                playEpisode(serie, episode, false);
+            } else {
+                console.warn(
+                    'No se encontró el episodio solicitado:',
+                    episodeNumber
+                );
+            }
+        }
     }
 
     // =====================================
@@ -307,6 +479,9 @@ document.addEventListener('DOMContentLoaded', () => {
         document.body.style.overflow = '';
 
         modalBody.replaceChildren();
+
+        // Limpiar parámetros de la dirección
+        updateURL(null, null, 'replace');
     }
 
     closeModalBtn?.addEventListener('click', closeModal);
@@ -314,16 +489,6 @@ document.addEventListener('DOMContentLoaded', () => {
     modal.addEventListener('click', event => {
 
         if (event.target === modal) {
-            closeModal();
-        }
-    });
-
-    document.addEventListener('keydown', event => {
-
-        if (
-            event.key === 'Escape' &&
-            modal.classList.contains('active')
-        ) {
             closeModal();
         }
     });
@@ -346,12 +511,66 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // =====================================
+    // NAVEGACIÓN DEL NAVEGADOR
+    // =====================================
+
+    function restoreFromURL() {
+
+        const params = new URLSearchParams(window.location.search);
+
+        const serieId = params.get('id');
+        const episodeNumber = params.get('ep');
+
+        // Si no hay ID, cerrar modal
+        if (!serieId) {
+
+            modal.classList.remove('active');
+            modal.setAttribute('aria-hidden', 'true');
+
+            document.body.style.overflow = '';
+
+            modalBody.replaceChildren();
+
+            return;
+        }
+
+        // Buscar serie
+        const serie = seriesById.get(serieId);
+
+        if (!serie) {
+
+            console.warn('No se encontró la serie:', serieId);
+
+            modal.classList.remove('active');
+            modal.setAttribute('aria-hidden', 'true');
+
+            document.body.style.overflow = '';
+
+            modalBody.replaceChildren();
+
+            return;
+        }
+
+        // Abrir serie y, si corresponde, episodio
+        openModal(serie, {
+            updateHistory: false,
+            episodeNumber: episodeNumber
+        });
+    }
+
+    window.addEventListener('popstate', () => {
+
+        restoreFromURL();
+
+    });
+
+    // =====================================
     // BÚSQUEDA
     // =====================================
 
     function searchSeries() {
 
-        const query = searchInput.value.trim();
+        const query = searchInput?.value.trim() || '';
 
         if (!query) {
             renderSeries(seriesData);
@@ -408,6 +627,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // =====================================
 
     renderSeries(seriesData);
+
+    // Comprobar si la página recibió un enlace compartido
+    restoreFromURL();
 
     console.log('Share Series optimizado.');
     console.log('Series disponibles:', seriesData.length);
