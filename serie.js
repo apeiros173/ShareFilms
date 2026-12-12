@@ -1384,7 +1384,6 @@ const SERIES = [
         thumb: "series/witch-crush-love-potion-ep7.webp",
         image: "series/witch-crush-love-potion-ep7.webp",
         drive: "https://drive.google.com/file/d/1riyIuv1-O2BcC5uAwn-03neIigR3cqJG/preview",
-        video: "trailers/clip/witch-crush-love-potion.mp4",
         estreno:"maraton"
       },
       {
