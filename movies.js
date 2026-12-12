@@ -42,7 +42,7 @@ const MOVIES = [
   },
   {
     id: "spiderman3-beyond-into-the-spiderverse",
-    title: "Spider-Man 3 Proximamente[2027]: Beyond into the spiderverse",
+    title: "Spider-Man 3: Beyond into the spiderverse | Proximamente 18 de junio de 2027",
     year: 2027,
     duration: "2h 20m",
     rating: "PG",
@@ -194,8 +194,8 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-leyenda-de-la-llorona.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1RmTB31IcjqnRj05Ms0bzgRm0ZVuBvxaf/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-de-las-momias",
@@ -476,6 +476,20 @@ const MOVIES = [
     post: "posters/how-train-your-dragon-2025.webp",
     movie: "https://drive.google.com/file/d/1H38GlsIAHeh0wPGTgpz7woih5sktNfwB/preview"
   },
+  {
+    id: "how-train-your-dragon-live-action2",
+    title: "Cómo Entrenar a tu Dragón 2 - Live Action | Próximamente el 11 de Junio de 2027",
+    year: 2027,
+    duration: "2h 10m",
+    rating: "",
+    genres: ["Aventura","Infantil","Acción"],
+    description:"",
+    trailerUrl: "trailers/",
+    image: "images/how-train-your-dragon-live-action2.webp",
+    post: "posters/how-train-your-dragon-live-action2.webp",
+    movie: "preview",
+    estreno:"Próximamente"
+  },
   { id: "avatar-2009",
     title: "Avatar",
     year: 2009,
@@ -670,8 +684,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "images/miraculous-world-5.webp",
     post : "posters/miraculous-tokio.jpg",
-    movie: "https://drive.google.com/file/d/1e9r7j8CkkhBpx0EPWwxoIshq3ZklTO06/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/1e9r7j8CkkhBpx0EPWwxoIshq3ZklTO06/preview"
   },
   {
     id: "miraculous-awakening",
@@ -1270,8 +1283,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "https://lumiere-a.akamaihd.net/v1/images/toy_story_c00b8d79.jpeg?region=0,0,1080,1350",
     post: "posters/toy-story-5.webp",
-    movie: "https://drive.google.com/file/d/1jpjpgs6uTEoa7JSdVwoEO_Pc2QulQ2Cv/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/1jpjpgs6uTEoa7JSdVwoEO_Pc2QulQ2Cv/preview"
   },
   {
     id: "guardians-of-the-galaxy",
@@ -1516,7 +1528,7 @@ const MOVIES = [
   },
   {
     id: "inside-out2",
-    title: "Intensamente 2 - 360 (Grabado de Cine)",
+    title: "Intensamente 2",
     year: 2024,
     duration: "1h 36m",
     rating: "PG-13",
@@ -1526,21 +1538,8 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "images/inside-out2.webp",
     post: "posters/inside-out2.webp",
-    movie: "https://drive.google.com/file/d/19t0x3ixt8Xbf9ZV9dqhqdGWZevUsnt-K/preview"
-  },
-  {
-    id: "inside-out2-720",
-    title: "Intensamente 2 - 720",
-    year: 2024,
-    duration: "1h 36m",
-    rating: "PG-13",
-    calidad: "360p",
-    genres: ["Infantil","Comedia","Animación"],
-    description:"Ahora que es adolescente, Riley experimenta nuevos sentimientos como Ansiedad y Envidia, que se imponen a los viejos mientras ella duda sobre si abandonar a sus antiguas amigas por otras de la escuela secundaria.",
-    trailerUrl: sampleTrailer,
-    image: "images/inside-out2.webp",
-    post: "posters/inside-out2.webp",
-    movie: "https://drive.google.com/file/d/1be-AUboq2_1vzBWt41QBXdoW0YWb_ljn/preview"
+    movie: "https://drive.google.com/file/d/16obEGyLITkSHiGvyWZEyyswOEYPkMaCK/preview",
+    estreno:"maraton"
   },
   {
     id: "thor",
@@ -3078,7 +3077,7 @@ const MOVIES = [
     genres: ["Romance","Drama","Anime","Animación"],
     description:"Shôko Nishimiya, una estudiante de primaria sorda, empieza a sentir el bullying de sus nuevos compañeros cuando se cambia de colegio. El peor de todos es Ishida Shôya, quien termina por forzar que Nishimiya se cambie de escuela. Años después, Ishida buscará la redención de sus malas acciones.",
     trailerUrl: "trailers/",
-    image: "images/a-silent-voice.webp",
+    image: image,
     post: "posters/a-silent-voice.webp",
     movie: "https://drive.google.com/file/d/151F3ZBRqkM6gBjw-si4wCj5AffCP83X_/preview"
 },
@@ -3171,6 +3170,24 @@ const MOVIES = [
     image: "images/jeepers-creepers.webp",
     post: "posters/jeepers-creepers.webp",
     movie: "https://drive.google.com/file/d/1bjwD_wXros0Gp07L5sKCNDCOMYeNBBT5/preview",
+    estreno:"maraton"
+},
+{
+    id: "austin-powers3-goldmember",
+    title: "Austin Powers 3: En el Miembro de Oro",
+    year: 2002,
+    duration: "1h 30m",
+    rating: "B",
+    calidad: "720p",
+    genres: ["Acción","Comedia"],
+    description:"Tras fugarse de una cárcel de máxima seguridad, el Dr. Evil y Mini-Me unen fuerzas con Goldmember, un excéntrico villano obsesionado con el oro y la música disco. Juntos secuestran al legendario espía británico Nigel Powers, padre de Austin. Para rescatarlo, Austin viaja en el tiempo hasta 1975 y se reencuentra con Foxxy Cleopatra, una detective con quien tiene historia y que lo ayuda a investigar la guarida de los villanos. ",
+    keywords:[
+      "Austin Powers En Goldmember"
+    ],
+    trailerUrl: "trailers/",
+    image: "images/austin-powers3-goldmember.webp",
+    post: "posters/austin-powers3-goldmember.webp",
+    movie: "https://drive.google.com/file/d/1lNGkW-xPsGn72J6haxQ_iTIhwlCfXJHk/preview",
     estreno:"maraton"
 }
 ];
