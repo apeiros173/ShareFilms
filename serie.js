@@ -1383,8 +1383,7 @@ const SERIES = [
         description:"Una visita inesperada lleva a Rose a reflexionar sobre el amor, el deber y sus propios sentimientos.",
         thumb: "series/witch-crush-love-potion-ep7.webp",
         image: "series/witch-crush-love-potion-ep7.webp",
-        drive: "https://drive.google.com/file/d/1riyIuv1-O2BcC5uAwn-03neIigR3cqJG/preview",
-        estreno:"maraton"
+        drive: "https://drive.google.com/file/d/1riyIuv1-O2BcC5uAwn-03neIigR3cqJG/preview"
       },
       {
         id: "episode-8",
@@ -1692,6 +1691,7 @@ const SERIES = [
     video: "trailers/clip/.mp4",
     post: "series/konosuba-an-explosion-on-this-wonderful-world.avif",
     genres: ["Anime","Animación"],
+    estreno:"maraton",
     continuacion:"kono-subarashii-sekai-ni-shukufuku-wo!",
     episodes: [
       {
@@ -1979,7 +1979,6 @@ const SERIES = [
     image: "series/image/demon-slayer-tp1.webp",
     video: "trailers/clip/.mp4",
     post: "series/kimetsu-no-yaiba.webp",
-    estreno:"maraton",
     genres: ["Animación","Anime","Acción","Intenso"],
     episodes: [
       {
