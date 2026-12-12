@@ -1,3 +1,4 @@
+
 'use strict';
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -124,7 +125,6 @@ document.addEventListener('DOMContentLoaded', () => {
             image.remove();
         };
 
-
         const overlay = createElement('div', 'movie-overlay');
 
         const title = createElement(
@@ -162,7 +162,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
         container.replaceChildren(fragment);
 
-        noResults.style.display = items.length ? 'none' : 'block';
+        if (noResults) {
+            noResults.style.display = items.length ? 'none' : 'block';
+        }
 
     }
 
@@ -234,7 +236,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
         }
 
-
         // Episodios individuales
         const episodes = Array.isArray(serie.episodes)
             ? serie.episodes
@@ -255,9 +256,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 image: episode.thumb || episode.image || serie.image || serie.post,
 
                 displayTitle:
-                    `${serie.title} - Ep. ${episode.n}: ${episode.name || 'Sin título'}`,
+                    `${getTitle(serie)} - Ep. ${episode.n}: ${episode.name || 'Sin título'}`,
 
-                serieTitle: serie.title,
+                serieTitle: getTitle(serie),
 
                 serieId: serieId
 
@@ -295,6 +296,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     }
 
+
+    // =====================================
+    // REPRODUCCIÓN GENERAL
+    // =====================================
 
     function playVideo(video, title, description = '') {
 
@@ -337,6 +342,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     }
 
+
+    // =====================================
+    // INFORMACIÓN GENERAL
+    // =====================================
 
     function showInformation(title, description = '', episodes = []) {
 
@@ -410,6 +419,289 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     // =====================================
+    // INFORMACIÓN DE SERIE COMPLETA
+    // =====================================
+
+    
+function showSeriesInformation(serie) {
+
+    const fragment = document.createDocumentFragment();
+
+    const information = createElement('div', 'info-container');
+
+    // =================================
+    // CONTENEDOR DE PORTADA / REPRODUCTOR
+    // =================================
+
+    const mediaContainer = createElement(
+        'div',
+        'series-detail-media'
+    );
+
+    mediaContainer.id = 'series-media-container';
+
+    const image = document.createElement('img');
+
+    const primaryImage = serie.post || serie.image || '';
+    const secondaryImage = serie.image || serie.post || '';
+
+    image.src = primaryImage;
+    image.alt = getTitle(serie);
+    image.className = 'series-detail-poster';
+    image.loading = 'lazy';
+    image.decoding = 'async';
+
+    image.onerror = () => {
+
+        image.onerror = null;
+
+        if (
+            secondaryImage &&
+            image.src !== new URL(secondaryImage, document.baseURI).href
+        ) {
+            image.src = secondaryImage;
+        } else {
+            image.remove();
+        }
+
+    };
+
+    mediaContainer.appendChild(image);
+
+
+    // =================================
+    // TÍTULO
+    // =================================
+
+    information.appendChild(
+        createElement(
+            'h2',
+            'series-detail-title',
+            getTitle(serie)
+        )
+    );
+
+
+    // =================================
+    // INFORMACIÓN
+    // =================================
+
+    const year = getYear(serie);
+
+    const genres = Array.isArray(serie.genres)
+        ? serie.genres.join(', ')
+        : 'No disponibles';
+
+    information.appendChild(
+        createElement(
+            'p',
+            'series-detail-description',
+            `Año: ${year || 'No disponible'} | Géneros: ${genres}`
+        )
+    );
+
+
+    // =================================
+    // SINOPSIS
+    // =================================
+
+    const description = serie.description || serie.descripcion || '';
+
+    if (description) {
+
+        information.appendChild(
+            createElement(
+                'p',
+                'series-detail-synopsis',
+                description
+            )
+        );
+
+    }
+
+
+    // =================================
+    // INFORMACIÓN DEL EPISODIO
+    // =================================
+
+    const episodeInformation = createElement(
+        'div',
+        'series-episode-information'
+    );
+
+    episodeInformation.id = 'series-episode-information';
+
+
+    // =================================
+    // LISTA DE EPISODIOS
+    // =================================
+
+    const episodesTitle = createElement(
+        'h3',
+        'episodes-title',
+        'Capítulos'
+    );
+
+    const episodesList = createElement('ul', 'capitulos');
+
+    const episodes = Array.isArray(serie.episodes)
+        ? serie.episodes
+        : [];
+
+    episodes.forEach(episode => {
+
+        const item = createElement('li', 'episode-item');
+
+        item.appendChild(
+            createElement(
+                'span',
+                'episode-name',
+                `Ep. ${episode.n}: ${episode.name || 'Sin título'}`
+            )
+        );
+
+        if (getVideo(episode)) {
+
+            const playButton = createElement(
+                'button',
+                'episode-link',
+                'Ver capítulo'
+            );
+
+            playButton.type = 'button';
+            playButton.dataset.seriesEpisode = 'true';
+            playButton.dataset.seriesId = String(serie.id);
+            playButton.dataset.episodeNumber = episode.n;
+
+            item.appendChild(playButton);
+
+        }
+
+        episodesList.appendChild(item);
+
+    });
+
+
+    if (episodes.length === 0) {
+
+        episodesList.appendChild(
+            createElement(
+                'li',
+                '',
+                'No hay capítulos disponibles.'
+            )
+        );
+
+    }
+
+
+    // =================================
+    // CONSTRUIR FICHA
+    // =================================
+
+    fragment.append(
+        mediaContainer,
+        information,
+        episodeInformation,
+        episodesTitle,
+        episodesList
+    );
+
+    modalBody.replaceChildren(fragment);
+
+    openModal();
+
+}
+
+
+
+    // =====================================
+    // REPRODUCIR CAPÍTULO SIN OCULTAR SERIE
+    // =====================================
+
+    
+function playSeriesEpisode(serie, episode) {
+
+    const video = getVideo(episode);
+
+    if (!video) return;
+
+    // Buscar el contenedor que actualmente muestra la portada
+    const mediaContainer = modalBody.querySelector(
+        '#series-media-container'
+    );
+
+    const episodeInformation = modalBody.querySelector(
+        '#series-episode-information'
+    );
+
+    if (!mediaContainer || !episodeInformation) return;
+
+
+    // =================================
+    // REPRODUCTOR EN LUGAR DE LA PORTADA
+    // =================================
+
+    const videoContainer = createElement(
+        'div',
+        'video-container'
+    );
+
+    const iframe = document.createElement('iframe');
+
+    iframe.src = video;
+    iframe.title = `${getTitle(serie)} - Ep. ${episode.n}: ${episode.name || 'Capítulo'}`;
+    iframe.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    iframe.allowFullscreen = true;
+    iframe.loading = 'lazy';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+
+    videoContainer.appendChild(iframe);
+
+    // Reemplazar la imagen por el reproductor
+    mediaContainer.replaceChildren(videoContainer);
+
+
+    // =================================
+    // INFORMACIÓN DEL EPISODIO
+    // =================================
+
+    const information = createElement(
+        'div',
+        'info-container'
+    );
+
+    information.appendChild(
+        createElement(
+            'h3',
+            'series-episode-title',
+            `Ep. ${episode.n}: ${episode.name || 'Sin título'}`
+        )
+    );
+
+    const description = episode.description || episode.descripcion || '';
+
+    if (description) {
+
+        information.appendChild(
+            createElement(
+                'p',
+                'series-episode-description',
+                description
+            )
+        );
+
+    }
+
+    episodeInformation.replaceChildren(information);
+
+    openModal();
+
+}
+
+
+
+    // =====================================
     // CERRAR MODAL
     // =====================================
 
@@ -451,6 +743,7 @@ document.addEventListener('DOMContentLoaded', () => {
         let item;
 
 
+        // PELÍCULAS
         if (type === 'movie') {
 
             item = [...newMovies, ...recentItems].find(
@@ -469,6 +762,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
 
+        // EPISODIOS INDIVIDUALES
         if (type === 'episode') {
 
             item = recentItems.find(
@@ -487,6 +781,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
 
+        // SERIES COMPLETAS
         if (type === 'series') {
 
             item = seriesData.find(
@@ -495,11 +790,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (!item) return;
 
-            showInformation(
-                getTitle(item),
-                item.description || item.descripcion || '',
-                Array.isArray(item.episodes) ? item.episodes : []
-            );
+            showSeriesInformation(item);
 
         }
 
@@ -510,7 +801,10 @@ document.addEventListener('DOMContentLoaded', () => {
     recentContainer.addEventListener('click', handleCardClick);
 
 
-    // Accesibilidad: abrir tarjetas con Enter o Espacio
+    // =====================================
+    // ACCESIBILIDAD
+    // =====================================
+
     function handleCardKeyboard(event) {
 
         if (
@@ -535,9 +829,38 @@ document.addEventListener('DOMContentLoaded', () => {
     recentContainer.addEventListener('keydown', handleCardKeyboard);
 
 
-    // Reproducción de episodios desde el modal
+    // =====================================
+    // REPRODUCCIÓN DESDE EL MODAL
+    // =====================================
+
     modalBody.addEventListener('click', event => {
 
+        // CAPÍTULOS DE SERIES COMPLETAS
+        const seriesButton = event.target.closest(
+            'button[data-series-episode]'
+        );
+
+        if (seriesButton) {
+
+            const serie = seriesData.find(
+                item => String(item.id) === String(seriesButton.dataset.seriesId)
+            );
+
+            if (!serie) return;
+
+            const episode = serie.episodes?.find(
+                ep => String(ep.n) === String(seriesButton.dataset.episodeNumber)
+            );
+
+            if (!episode) return;
+
+            playSeriesEpisode(serie, episode);
+
+            return;
+        }
+
+
+        // REPRODUCCIÓN GENERAL
         const button = event.target.closest('button[data-video]');
 
         if (!button) return;
@@ -568,11 +891,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
     console.log('Share Films - Más recientes cargado.');
-
     console.log('Periodo:', FIRST_YEAR, '-', LAST_YEAR);
-
     console.log('Películas nuevas:', newMovies.length);
-
     console.log('Contenido recién agregado:', recentItems.length);
 
 });
