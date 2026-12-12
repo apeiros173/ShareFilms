@@ -1381,7 +1381,7 @@ const SERIES = [
         n: 7,
         name: "La que hechiza a la princesa es una bruja",
         description:"Una visita inesperada lleva a Rose a reflexionar sobre el amor, el deber y sus propios sentimientos.",
-        thumb: "series/image/witch-crush-love-potion.webp",
+        thumb: "series/witch-crush-love-potion-ep7.webp",
         image: "series/witch-crush-love-potion-ep7.webp",
         drive: "https://drive.google.com/file/d/1riyIuv1-O2BcC5uAwn-03neIigR3cqJG/preview",
         video: "trailers/clip/witch-crush-love-potion.mp4",
@@ -1392,7 +1392,7 @@ const SERIES = [
         n: 8,
         name: "La bruja del Bosque Durmiente",
         description:"Una visita de Harij altera la rutina de Rose y pone a prueba la distancia que intenta mantener.",
-        thumb: "series/witch-crush-love-potion-ep7.webp",
+        thumb: "series/witch-crush-love-potion-ep8.webp",
         image: "series/witch-crush-love-potion-ep8.webp",
         drive: "https://drive.google.com/file/d/1w3pzUwLLBviXHQ4yE8Eqs38OxCQC5VGI/preview",
         estreno:"maraton"
