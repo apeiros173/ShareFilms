@@ -294,7 +294,8 @@ const SERIES = [
     image: "series/scissor-seven-TP2.webp",
     post: "series/scissor-seven-tp-2-poster.webp",
     video: "trailers/clip/scissor-seven-TP2&ep=2.mp4",
-    genres: ["Anime"],
+    genres: ["Anime","Animación"],
+    continuacion:"scissor-seven-TP3",
     episodes: [
     {
       id: "episode-1",
@@ -385,7 +386,8 @@ const SERIES = [
     year: 2021,
     image: "series/scissor-seven-TP3.jpg",
     post: "series/scissor-seven-tp-3-poster.webp",
-    genres: ["Anime"],
+    genres: ["Anime","Animación"],
+    continuacion:"scissor-seven-TP4",
     episodes: [
     {
       id: "episode-1",
@@ -475,7 +477,8 @@ const SERIES = [
     year: 2023,
     image: "series/scissor-seven-TP4.webp",
     post: "series/scissor-seven-tp-4-poster.webp",
-    genres: ["Anime"],
+    genres: ["Anime","Animación"],
+    continuacion:"scissor-seven-TP5",
     episodes: [
     {
       id: "episode-1",
@@ -1006,7 +1009,7 @@ const SERIES = [
         description:"Mientras más rápido lo demuestres, más rápido morirá.",
         thumb: "series/spider-noir-tp1-ep3.webp",
         image: "series/spider-noir-tp1-ep3.webp",
-        drive: "",
+        drive: "https://drive.google.com/file/d/18XuNCQ6vXcKZP2DgdRn5lNbdXEcEi041/preview",
         estreno:"maraton"
       },
       {
@@ -1408,11 +1411,12 @@ const SERIES = [
       {
         id: "episode-10",
         n: 10,
-        name: "Próximamente: 07/Diciembre/2026 | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
-        drive: ""
+        name: "La larga noche de la bruja y el caballero",
+        description:"Rose añora las visitas de Harij, sin imaginar lo larga que puede hacerse una noche junto al lago.",
+        thumb: "series/witch-crush-love-potion-ep10.webp",
+        image: "series/witch-crush-love-potion-ep10.webp",
+        drive: "https://drive.google.com/file/d/1HCk_w9ufnhOR_wIk6jgzsFaEI82IsHMC/preview",
+        estreno:"maraton"
       },
       {
         id: "episode-11",
@@ -1426,7 +1430,7 @@ const SERIES = [
       {
         id: "episode-12",
         n: 12,
-        name: "Próximamente: 21/Diciembre/2026 | No Disponible",
+        name: "Episodio Final - Próximamente: 21/Diciembre/2026 | No Disponible",
         description:"",
         thumb: "posters/no-disponible-cat.png",
         image: "posters/no-disponible-cat.png",
@@ -1559,100 +1563,9 @@ const SERIES = [
     ]
   },
   {
-    id: "kono-subarashii-sekai-ni-bakuen-wo!",
-    title: "Konosuba: ¡Una Explosión en este Mundo Maravilloso! | Próximamente: 10 de Diciembre",
-    year: 2023,
-    keywords:[
-      "Kazuma",
-      "konosuba god's blessing on this wonderful world",
-      "konosuba",
-      "Kono Subarashii Sekai ni Shukufuku wo!"
-    ],
-    image: "series/image/kono-subarashii-sekai-ni-bakuen-wo.webp",
-    video: "trailers/clip/AQUA X KAZUMA _core _anime _kazuma _aqua _konosuba(MP4).mp4",
-    post: "series/konosuba-an-explosion-on-this-wonderful-world.avif",
-    genres: ["Anime","Animación"],
-    episodes: [
-      {
-        id: "episode-1",
-        n: 1,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/megumin/episodio-1.webp",
-        image: "series/megumin/episodio-1.webp",
-        drive: ""
-      },
-      {
-        id: "episode-2",
-        n: 2,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-3",
-        n: 3,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: 
-        ""
-      },
-      {
-        id: "episode-4",
-        n: 4,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-5",
-        n: 5,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-6",
-        n: 6,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-7",
-        n: 7,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      },
-      {
-        id: "episode-8",
-        n: 8,
-        name: " | No Disponible",
-        description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
-        drive: ""
-      }
-    ]
-  },
-  {
     id: "kono-subarashii-sekai-ni-shukufuku-wo!",
     title: "Konosuba: Un Mundo Maravilloso",
     year: 2016,
-    estreno:"maraton",
     keywords:[
       "Kazuma",
       "konosuba god's blessing on this wonderful world",
@@ -1766,6 +1679,133 @@ const SERIES = [
     ]
   },
   {
+    id: "kono-subarashii-sekai-ni-bakuen-wo!",
+    title: "Konosuba: ¡Una Explosión en este Mundo Maravilloso!",
+    year: 2023,
+    keywords:[
+      "Kazuma",
+      "konosuba god's blessing on this wonderful world",
+      "konosuba",
+      "Kono Subarashii Sekai ni Shukufuku wo!",
+      "Megumin"
+    ],
+    image: "series/image/kono-subarashii-sekai-ni-bakuen-wo.webp",
+    video: "trailers/clip/.mp4",
+    post: "series/konosuba-an-explosion-on-this-wonderful-world.avif",
+    genres: ["Anime","Animación"],
+    continuacion:"kono-subarashii-sekai-ni-shukufuku-wo!",
+    episodes: [
+      {
+        id: "episode-1",
+        n: 1,
+        name: " Los hechiceros con ojos carmesí",
+        description:"Megumin es una digna hija de una familia de los demonios carmesí, aunque ahora que se prepara para empezar sus estudios en la mejor academia mágica del mundo: Red Prison. ¿Y qué quiere estudiar ella? ¡La magia explosiva! Desde que la salvó una misteriosa mujer usando el poderoso hechizo EXPLOSION, ella no puede pensar en otra magia que no sea esa, aunque para el resto sea un chiste de magia.",
+        thumb: "series/megumin/episodio-1.webp",
+        image: "series/megumin/episodio-1.webp",
+        drive: "https://drive.google.com/file/d/1g3G5-0IYEZAdBSXp2OTQQjDEmnVhZNTB/preview"
+      },
+      {
+        id: "episode-2",
+        n: 2,
+        name: "El tabú de la academia de magia",
+        description:"Megumin sigue con sus clases, pero cuando su hermana le muestra algo que encontró, su vida escolar cambiará drásticamente.",
+        thumb: "series/megumin/episodio-2.webp",
+        image: "series/megumin/episodio-2.webp",
+        drive: "https://drive.google.com/file/d/1KyP_FYOp5IDkInXqity-2oXKtXa9N2dM/preview"
+      },
+      {
+        id: "episode-3",
+        n: 3,
+        name: "Los guardianes de la aldea",
+        description:"Las rivalidad y las amistades son cosas que pueden ser muy cercanas, no como el amor de Bukkori por la más bella de la aldea cuando él es un nini. Eso es ¿misión imposible?",
+        thumb: "series/megumin/episodio-3.webp",
+        image: "series/megumin/episodio-3.webp",
+        drive: "https://drive.google.com/file/d/1Y_Jyc89t31lOSd4PhUIHFFJpizThLfer/preview"
+      },
+      {
+        id: "episode-4",
+        n: 4,
+        name: "La solitaria con ojos color carmesí",
+        description:"Yunyun está muy extraña y Megumin no puede evitar pensar que le ocurre algo.",
+        thumb: "series/megumin/episodio-4.webp",
+        image: "series/megumin/episodio-4.webp",
+        drive: "https://drive.google.com/file/d/1u9C6QkzW3oJE8B4FCjzIGrJaiCwMt2dY/preview"
+      },
+      {
+        id: "episode-5",
+        n: 5,
+        name: "Preludio a un estallido de locura",
+        description:"Con Komekko en peligro, Megumin se prepara para afrontar una de las decisiones más difíciles de su vida.",
+        thumb: "series/megumin/episodio-5.webp",
+        image: "series/megumin/episodio-5.webp",
+        drive: "https://drive.google.com/file/d/1yndDNlDCSj0a6w7-dlJ6-OliaSHBL5H-/preview"
+      },
+      {
+        id: "episode-6",
+        n: 6,
+        name: "La razón de ser de una nini explosiva",
+        description:"Megumin ha logrado por fin su sueño de aprender magia explosiva, pero para ganarse la vida hace falta algo más que enormes explosiones. Ahorrar el dinero suficiente para emprender su viaje podría llevarle más tiempo del que pensaba.",
+        thumb: "series/megumin/episodio-6.webp",
+        image: "series/megumin/episodio-6.webp",
+        drive: "https://drive.google.com/file/d/1LQhiTYQGEvu1V9ikI7BgJsCwDjFr-Z0o/preview"
+      },
+      {
+        id: "episode-7",
+        n: 7,
+        name: "Alborotadores en la ciudad del agua",
+        description:"Megumin intenta ganarse la vida en Arcanretia, la ciudad de las aguas termales, pero no consigue ningún trabajo decente, y los que consigue, le duran poco. ¿Estará tan desesperada como para recurrir al culto de Axis?",
+        thumb: "series/megumin/episodio-7.webp",
+        image: "series/megumin/episodio-7.webp",
+        drive: "https://drive.google.com/file/d/1XdvaMCWL8TwPJshDP1qY6Lq0easQKVj-/preview"
+      },
+      {
+        id: "episode-8",
+        n: 8,
+        name: "Los fanáticos de la ciudad del agua",
+        description:"Tras la detención de Zesta, Megumin y el resto de la orden intentan exculparlo como pueden, aunque la situación acabará resolviéndose de una forma peculiar.",
+        thumb: "series/megumin/episodio-8.webp",
+        image: "series/megumin/episodio-8.webp",
+        drive: "https://drive.google.com/file/d/1dFxrpL7-Dp8Fl8arfCM9uPcN9dn7fth3/preview"
+      },
+      {
+        id: "episode-9",
+        n: 9,
+        name: "La destructora de la aldea de los demonios carmesí",
+        description:"Megumin y Yunyun parte en su viaje hacia Axel, pero lo que prometía ser un viaje tranquilo acaba siendo un... caos absoluto. Por suerte hay dos demonios carmesí que podrán ayudar a la caravana si atacan unos monstruos, ¿verdad?",
+        thumb: "series/megumin/episodio-9.webp",
+        image: "series/megumin/episodio-9.webp",
+        drive: "https://drive.google.com/file/d/10WAl68l3qke3zGl6OYD3yjQrbie9ufxC/preview"
+      },
+      {
+        id: "episode-10",
+        n: 10,
+        name: "Aventureras en la ciudad de los principiantes",
+        description:"Yunyun y Megumin comienzan a hacer trabajos como aventureras, pero primero necesitan un grupo en el que encajen, pero siendo Yunyun tan inocente y Megumin tan ¿problemática?, no les será fácil.",
+        thumb: "series/megumin/episodio-10webp",
+        image: "series/megumin/episodio-10.webp",
+        drive: "https://drive.google.com/file/d/1J2Ch_FXdCxA84P5rfUXElqxm4YqAJsaX/preview"
+      },
+      {
+        id: "episode-11",
+        n: 11,
+        name: "La chica explosiva y el bosque irregular",
+        description:"Un poderoso demonio aparece en Axel y el gremio se apresura en enviar a todos los aventureros disponibles, aunque necesitan la ayuda de la misteriosa arcipreste de cabello azul que llegó hace poco. ¿Aqua?",
+        thumb: "series/megumin/episodio-11.webp",
+        image: "series/megumin/episodio-11.webp",
+        drive: "https://drive.google.com/file/d/1hL0y_1N56HRodA_RbWdEwRLqRLHLRr03/preview"
+      },
+      {
+        id: "episode-12",
+        n: 12,
+        name: "¡Una explosión en este mundo maravilloso!",
+        description:"La historia de, según algunos, una gran maga, aunque muchos más la conocen como la niña loca de las explosiones, llega a su fin.",
+        thumb: "series/megumin/episodio-12.webp",
+        image: "series/megumin/episodio-12.webp",
+        drive: "https://drive.google.com/file/d/1OUEu6Mmd1VN4ruan5eavwIInHswCYnfL/preview"
+      }
+    ]
+  },
+  {
     id: "undead-unluck",
     title: "Undead Unluck! | Próximamente: 20 de Diciembre",
     year: 2023,
@@ -1781,7 +1821,7 @@ const SERIES = [
         description:"",
         thumb: "posters/no-disponible-cat.png",
         image: "posters/no-disponible-cat.png",
-        drive: ""
+        drive: "https://drive.google.com/file/d/11lZaPkkiy2g4xBbJnm8thA3eTtEFkqsO/preview"
       },
       {
         id: "episode-2",
@@ -2194,11 +2234,11 @@ const SERIES = [
       {
         id: "episode-1",
         n: 1,
-        name: " | No Disponible",
-        description:"",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
-        drive: ""
+        name: "Episodio 1",
+        description:"La llegada de Rashta al palacio pone de cabeza las vidas de Sovieshu y Navier.",
+        thumb: "series/the-remarried-empress/episodio-1.webp",
+        image: "series/the-remarried-empress/episodio-1.webp",
+        drive: "https://drive.google.com/file/d/1qSf8tvCfmwc2GdZUzNLDh9_3plYhTjae/preview"
       },
       {
         id: "episode-2",
@@ -2431,6 +2471,42 @@ const SERIES = [
         thumb: "series/.webp",
         image: "series/.webp",
         drive: ""
+      },
+      {
+        id: "episode-9",
+        n: 9,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-10",
+        n: 10,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-11",
+        n: 11,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
+      },
+      {
+        id: "episode-12",
+        n: 12,
+        name: " | No Disponible",
+        description:"",
+        thumb: "series/.webp",
+        image: "series/.webp",
+        drive: ""
       }
     ]
   },
@@ -2523,15 +2599,136 @@ const SERIES = [
   },
   {
     id: "ranma-remake",
-    title: "Ranma 1/2 () | Próximamente: 15 de Febrero",
-    year: 2022,
-    image: "series/ranma-remake-T1/ranma-T1.webp",
+    title: "Ranma 1/2 (2024) | Próximamente: 15 de Febrero",
+    year: 2024,
+    image: "series/ranma-remake-T1/ranma-image.webp",
+    logo:"logos/ranma-remake.png",
     video: "trailers/clip/",
-    post: "series/ranma-remake-T1.webp",
+    post: "series/ranma-remake-T1/ranma-T1.webp",
     genres: ["Animación","Anime"],
     keywords:[
-      "ranma"
+      "ranma",
+      "ranma y medio"
     ],
+    episodes: [
+      {
+        id: "episode-1",
+        n: 1,
+        name: "Aquí está Ranma",
+        description:"",
+        thumb: "series/ranma-remake-T1/episodio-1.webp",
+        image: "series/ranma-remake-T1/episodio-1.webp",
+        drive: "https://drive.google.com/file/d/1GUvo3gdanLVyE3Dg92JLvDLwRpDmml2m/preview"
+      },
+      {
+        id: "episode-2",
+        n: 2,
+        name: "¡Odio a los hombres! | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1hoSknS-jzAxGdWqdcU_bZ2XfbD6to7X3/view?usp=sharing"
+      },
+      {
+        id: "episode-3",
+        n: 3,
+        name: "Porque a él le gusta alguien | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1OWNzObRlIVgu3Wa-CsgGaR2z86jQCsid/view?usp=sharing"
+      },
+      {
+        id: "episode-4",
+        n: 4,
+        name: "El Cazador | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1fllFOWLZ08Yp7Q1kKU4oNXBsTElfhKnM/view?usp=sharing"
+      },
+      {
+        id: "episode-5",
+        n: 5,
+        name: "¿Quién dice que eres linda? | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1TRo4ifZUY_HBTthFXyuMvUsyjhRLXrPb/view?usp=sharing"
+      },
+      {
+        id: "episode-6",
+        n: 6,
+        name: "Kodachi, la Rosa Negra | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1gkbySRfsD48RlVRILGT4YMezCdLoYPii/view?usp=sharing"
+      },
+      {
+        id: "episode-7",
+        n: 7,
+        name: "Competencia Intensa | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1Tz_PyL0zSYYdYsU87a3DtprrJvKT4glU/view?usp=sharing"
+      },
+      {
+        id: "episode-8",
+        n: 8,
+        name: "Querida Charlotte | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1s8s0EFk5XfPjNRRzxiRgsRD_aK5-l1R_/view?usp=sharing"
+      },
+      {
+        id: "episode-9",
+        n: 9,
+        name: "Nunca te soltaré | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1fE07W1o0mix4ShZoCl62lXdX3vVPWsTX/view?usp=sharing"
+      },
+      {
+        id: "episode-10",
+        n: 10,
+        name: "El beso de la Muerte | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/18ybAcvUBdS5QjU8pv5TSx5SUyStBk9qQ/preview"
+      },
+      {
+        id: "episode-11",
+        n: 11,
+        name: "A ti te amo | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1ek6kFHlRDKl6OGLUSda1mK8VyJBYtsaS/preview"
+      },
+      {
+        id: "episode-12",
+        n: 12,
+        name: "Shampoo hace limpieza | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: "https://drive.google.com/file/d/1og0N8aArZVA63uAJKctepWZ4DIL9Dkfh/preview"
+      }
+    ]
+  },
+  {
+    id: "oshi-no-ko",
+    title: "Oshi No Ko | Próximamente: 30 de Febrero",
+    year: 2022,
+    image: "series/no-disponible-cat.png",
+    video: "trailers/clip/",
+    post: "series/no-disponible-cat.png",
+    genres: ["Animación","Anime"],
     episodes: [
       {
         id: "episode-1",
@@ -2547,8 +2744,8 @@ const SERIES = [
         n: 2,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: ""
       },
       {
@@ -2556,8 +2753,8 @@ const SERIES = [
         n: 3,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: 
         ""
       },
@@ -2566,8 +2763,8 @@ const SERIES = [
         n: 4,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: ""
       },
       {
@@ -2575,8 +2772,8 @@ const SERIES = [
         n: 5,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: ""
       },
       {
@@ -2584,8 +2781,8 @@ const SERIES = [
         n: 6,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: ""
       },
       {
@@ -2593,8 +2790,8 @@ const SERIES = [
         n: 7,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: ""
       },
       {
@@ -2602,8 +2799,44 @@ const SERIES = [
         n: 8,
         name: " | No Disponible",
         description:"",
-        thumb: "series/.webp",
-        image: "series/.webp",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: ""
+      },
+      {
+        id: "episode-9",
+        n: 9,
+        name: " | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: ""
+      },
+      {
+        id: "episode-10",
+        n: 10,
+        name: " | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: ""
+      },
+      {
+        id: "episode-11",
+        n: 11,
+        name: " | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
+        drive: ""
+      },
+      {
+        id: "episode-12",
+        n: 12,
+        name: " | No Disponible",
+        description:"",
+        thumb: "posters/no-disponible-cat.png",
+        image: "posters/no-disponible-cat.png",
         drive: ""
       }
     ]
