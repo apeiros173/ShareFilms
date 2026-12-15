@@ -1420,8 +1420,8 @@ const SERIES = [
         n: 11,
         name: "Lo que siente el caballero y las mentiras de la bruja",
         description:"Mientras busca un remedio para Harij, Rose descubre que tenerlo tan cerca le complica más las cosas.",
-        thumb: "posters/no-disponible-cat.png",
-        image: "posters/no-disponible-cat.png",
+        thumb: "series/witch-crush-love-potion-ep11.webp",
+        image: "series/witch-crush-love-potion-ep11.webp",
         drive: "https://drive.google.com/file/d/1vyH42Ya58yq25QFcCcFnw0wxh6-gusmQ/preview",
         estreno:"maraton"
       },
