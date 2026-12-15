@@ -1392,8 +1392,7 @@ const SERIES = [
         description:"Una visita de Harij altera la rutina de Rose y pone a prueba la distancia que intenta mantener.",
         thumb: "series/witch-crush-love-potion-ep8.webp",
         image: "series/witch-crush-love-potion-ep8.webp",
-        drive: "https://drive.google.com/file/d/1w3pzUwLLBviXHQ4yE8Eqs38OxCQC5VGI/preview",
-        estreno:"maraton"
+        drive: "https://drive.google.com/file/d/1w3pzUwLLBviXHQ4yE8Eqs38OxCQC5VGI/preview"
       },
       {
         id: "episode-9",
@@ -1419,11 +1418,12 @@ const SERIES = [
       {
         id: "episode-11",
         n: 11,
-        name: "Próximamente: 14/Diciembre/2026 | No Disponible",
-        description:"",
+        name: "Lo que siente el caballero y las mentiras de la bruja",
+        description:"Mientras busca un remedio para Harij, Rose descubre que tenerlo tan cerca le complica más las cosas.",
         thumb: "posters/no-disponible-cat.png",
         image: "posters/no-disponible-cat.png",
-        drive: ""
+        drive: "https://drive.google.com/file/d/1vyH42Ya58yq25QFcCcFnw0wxh6-gusmQ/preview",
+        estreno:"maraton"
       },
       {
         id: "episode-12",
