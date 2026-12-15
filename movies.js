@@ -185,7 +185,7 @@ const MOVIES = [
   },
   {
     id: "la-leyenda-de-la-llorona",
-    title: "La Leyenda de la Llorona | Próximamente",
+    title: "La Leyenda de la Llorona",
     year: 2011,
     duration: "1h ",
     rating: "A",
@@ -2996,27 +2996,6 @@ const MOVIES = [
     movie: "https://drive.google.com/file/d/1ZExdDZPZ6Dh4eJ7CnT2jaEH4p89Vh5qa/preview"
 },
 {
-    id: "chainsaw-man-arco-de-reze-720",
-    title: "Chainsaw Man  - Arco de Reze - Película completa en Español Latino 🇲🇽",
-    year: 2025,
-    duration: "1h 45m",
-    rating: "B",
-    calidad: "720p",
-    genres: ["Animación","Anime","Terror","Acción"],
-    description:"En medio de una guerra sangrienta entre demonios y cazadores, comienza otra batalla en el corazón de Denji al conocer a una misteriosa chica llamada Reze. Denji se prepara para su batalla más letal.",
-    trailerUrl: "trailers/",
-    keywords: [
-    "chainsawman",
-    "chainsawMan",
-    "chainsaw-man",
-    "denji",
-    "reze"
-    ],
-    image: "images/chainsaw-man-arco-de-reze.webp",
-    post: "posters/chainsaw-man-arco-de-reze.webp",
-    movie: "https://drive.google.com/file/d/1bz_9jKz7Ko-yIl07zRlzMfiQI9-d8OWO/preview"
-},
-{
     id: "chainsaw-man-arco-de-reze-480",
     title: "Chainsaw Man – La Película - Arco de Reze - SUB ESPAÑOL",
     year: 2025,
@@ -3077,7 +3056,7 @@ const MOVIES = [
     genres: ["Romance","Drama","Anime","Animación"],
     description:"Shôko Nishimiya, una estudiante de primaria sorda, empieza a sentir el bullying de sus nuevos compañeros cuando se cambia de colegio. El peor de todos es Ishida Shôya, quien termina por forzar que Nishimiya se cambie de escuela. Años después, Ishida buscará la redención de sus malas acciones.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/a-silent-voice.webp",
     post: "posters/a-silent-voice.webp",
     movie: "https://drive.google.com/file/d/151F3ZBRqkM6gBjw-si4wCj5AffCP83X_/preview"
 },
