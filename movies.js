@@ -2136,7 +2136,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: "images/avengers5-doomsday.webp",
     post: "posters/avengers5-doomsday.webp",
-    movie: "https://drive.google.com/file/d/14K4Je6q4t-k996EU_ZU54rneVzwdtKyf/view?usp=sharing",
+    movie: "https://drive.google.com/file/d/14K4Je6q4t-k996EU_ZU54rneVzwdtKyf/preview",
     estreno: "maraton"
 },
 {
