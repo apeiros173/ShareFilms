@@ -2125,19 +2125,19 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "movie-5",
-    title: "Proximamente | Avengers: Doomsday",
-    year: 2014,
-    duration: "1h ",
+    id: "avengers5-doomsday",
+    title: "Avengers: Doomsday",
+    year: 2026,
+    duration: "2h 30min",
     rating: "B",
     calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    genres: ["Ciencia Ficción","Acción"],
+    description:"Avengers: Doomsday sigue a los Vengadores, los Cuatro Fantásticos, los X-Men y otros héroes de tres universos distintos que deben unir fuerzas —y dejar atrás sus recelos— para evitar el colapso del multiverso provocado por el Doctor Doom",
     trailerUrl: "trailers/",
-    image: image,
-    post: "posters/avengers-doomsday.webp",
-    movie: "",
-    estreno: "Próximamente"
+    image: "images/avengers5-doomsday.webp",
+    post: "posters/avengers5-doomsday.webp",
+    movie: "https://drive.google.com/file/d/14K4Je6q4t-k996EU_ZU54rneVzwdtKyf/view?usp=sharing",
+    estreno: "maraton"
 },
 {
     id: "movie-6",
