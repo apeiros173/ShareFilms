@@ -42,7 +42,7 @@ const MOVIES = [
   },
   {
     id: "spiderman3-beyond-into-the-spiderverse",
-    title: "Spider-Man 3: Beyond into the spiderverse | Proximamente 18 de junio de 2027",
+    title: "Spider-Man 3:Más Allá Del Spiderverse | Proximamente 18 de junio de 2027",
     year: 2027,
     duration: "2h 20m",
     rating: "PG",
@@ -187,68 +187,68 @@ const MOVIES = [
     id: "la-leyenda-de-la-llorona",
     title: "La Leyenda de la Llorona",
     year: 2011,
-    duration: "1h ",
+    duration: "1h 21min",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
+    description: "Después de derrotar a la Nahualá, Leo San Juan se enfrenta ahora a su primera gran misión, liberar a Xochimilco de La Llorona, el espíritu de una mujer que durante cientos de años ha asolado a la comunidad y ha secuestrado a decenas de niños",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/la-leyenda-de-la-llorona.webp",
     post: "posters/la-leyenda-de-la-llorona.webp",
-    movie: "https://drive.google.com/file/d/1RmTB31IcjqnRj05Ms0bzgRm0ZVuBvxaf/preview",
+    movie: "https://drive.google.com/file/d/1s4mgazgmWSH_w1MYD-gsYOfXs3ppdfLa/preview",
     estreno: "maraton"
   },
   {
     id: "la-leyenda-de-las-momias",
-    title: "La Leyenda de las Momias | Próximamente",
+    title: "La Leyenda de las Momias",
     year: 2014,
-    duration: "1h ",
+    duration: "1h 24min",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
+    description: "Leo San Juan y sus amigos espectrales (Teodora, Alebrije y Don Andrés) viajan a Guanajuato para rescatar a Xóchitl y frenar el despertar de unas momias vinculadas a desapariciones en las minas y a un empresario francés llamado Rousseau.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/la-leyenda-de-las-momias.webp",
     post: "posters/la-leyenda-de-las-momias.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1_A0qIAeAcTbtzK5v8QbMu-HJ6GEEGwmN/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-del-chupacabras",
-    title: "La Leyenda del ChupaCabras | Próximamente",
+    title: "La Leyenda del ChupaCabras",
     year: 2016,
-    duration: "1h ",
+    duration: "1h 22min",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
+    description: "El equipo de siempre llega al rescate cuando Leo cae prisionero de las fuerzas realistas y conoce a un monstruo sediento de sangre.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/la-leyenda-del-chupacabras.webp",
     post: "posters/la-leyenda-del-chupacabras.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1rS6Z2m5sWo2YxoGrMwWZiw40JbtKvscY/preview",
+    estreno: "maraton"
   },
   {
     id: "la-leyenda-del-charro-negro",
-    title: "La Leyenda del Charro Negro | Próximamente",
+    title: "La Leyenda del Charro Negro",
     year: 2018,
-    duration: "1h ",
+    duration: "1h 25min",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
-    description: "",
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
+    description: "Leo y sus amigos arriesgan su vida al cruzar al inframundo para vencer al Charro Negro y rescatar el alma de una niña, que fue tomada por él a cambio de un trato con su padre. El Charro Negro quiere robar el alma de Leo, con el fin de que sea su sucesor.",
     keywords:[
       "la venganza del Charro Negro"
     ],
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/la-leyenda-del-charro-negro.webp",
     post: "posters/la-leyenda-del-charro-negro.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1i3cJj1Lpn69VgRxYwfXwxojRu7C10evZ/preview",
+    estreno: "maraton"
   },
   {
     id: "las-leyendas_el-origen",
     title: "La Leyendas - El Origen",
     year: 2022,
-    duration: "1h 25m",
+    duration: "1h 25min",
     rating: "A",
-    genres: ["Animación", "Terror", "Aventura","Infantil"],
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
     description: "La vida de Finado y Moribunda cambia radicalmente cuando su misión se vuelve salvar a un bebé humano que cruzó el portal que separa los Reinos de los Vivos y los Muertos ya que ha arruinado los malévolos planes de Moira, una poderosa hechicera.",
     trailerUrl: "trailers/",
     image: "images/las-leyendas_el-origen.webp",
@@ -260,9 +260,9 @@ const MOVIES = [
     id: "la-leyenda-de-los-chaneques",
     title: "La Leyenda de los Chaneques",
     year: 2023,
-    duration: "1h 25min",
+    duration: "1h 29min",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
     description: "Cinco años después de haber renunciado a sus poderes, Leo San Juan se encuentra en Veracruz acompañando a Nando cuando una antigua maldición local regresa. Esta vez, Leo no tiene poderes, no tiene amigos, tiempo y, al parecer… tampoco oportunidad.",
     trailerUrl: "trailers/la-leyenda-de-los-chaneques.mp4",
     image: "images/la-leyenda-de-los-chaneques.webp",
@@ -271,11 +271,11 @@ const MOVIES = [
   },
   {
     id: "la-venganza-del-charro-negro",
-    title: "La Venganza del Charro Negro | Próximamente",
-    year: 2018,
-    duration: "1h ",
+    title: "La Venganza del Charro Negro",
+    year: 2026,
+    duration: "1h 34min",
     rating: "A",
-    genres: ["Animación", "Fantasía", "Aventura"],
+    genres: ["Animación", "Fantasía", "Aventura","Infantil","Terror"],
     description: "",
     keywords:[
       "la Leyenda del Charro Negro"
@@ -283,7 +283,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: image,
     post: "posters/la-venganza-del-charro-negro.jpg",
-    movie: "",
+    movie: "https://drive.google.com/file/d/1yMxtz16R7hqm43aL3c3aMr9KUuhBZPQ1/preview",
     estreno: "Próximamente"
   },
   {
@@ -1538,8 +1538,7 @@ const MOVIES = [
     trailerUrl: sampleTrailer,
     image: "images/inside-out2.webp",
     post: "posters/inside-out2.webp",
-    movie: "https://drive.google.com/file/d/16obEGyLITkSHiGvyWZEyyswOEYPkMaCK/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/16obEGyLITkSHiGvyWZEyyswOEYPkMaCK/preview"
   },
   {
     id: "thor",
@@ -1822,8 +1821,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: "images/zootopia2.webp",
     post: "posters/zootopia2.webp",
-    movie: "https://drive.google.com/file/d/1uoIC4Fb31Eh_h1ws5j3wAAz_P52-QQIo/preview",
-    estreno: "maraton"
+    movie: "https://drive.google.com/file/d/1uoIC4Fb31Eh_h1ws5j3wAAz_P52-QQIo/preview"
 },
 {
     id: "spiderman-no-way-home",
@@ -2110,19 +2108,19 @@ const MOVIES = [
     estreno: "Próximamente"
 },
 {
-    id: "movie-4",
-    title: "Proximamente | Spiderman: Brand New Day",
+    id: "spider-man4_brand-new-day",
+    title: "Spiderman: Un Nuevo Día",
     year: 2026,
-    duration: "1h ",
+    duration: "2h 32min",
     rating: "B",
-    calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    calidad: "1080p",
+    genres: ["Aventura","Ciencia Ficción","Superhéroes","Acción"],
+    description:"Cuatro años después del hechizo del Doctor Strange, Peter Parker sigue aprendiendo a vivir en un mundo que ha olvidado quién es y a controlar mejor sus poderes. Sin embargo, deberá enfrentarse a una nueva amenaza: Jean, una joven con habilidades telepáticas cuyas verdaderas intenciones son un misterio.",
     trailerUrl: "trailers/",
-    image: image,
+    image: "images/spiderman-brand-new-day.webp",
     post: "posters/spiderman-brand-new-day.webp",
-    movie: "",
-    estreno: "Próximamente"
+    movie: "https://drive.google.com/file/d/1qX7C21ui88YiVVdeHoUv-HmBbNDZHwGm/preview",
+    estreno: "maraton"
 },
 {
     id: "avengers5-doomsday",
@@ -2132,11 +2130,11 @@ const MOVIES = [
     rating: "B",
     calidad: "360p",
     genres: ["Ciencia Ficción","Acción"],
-    description:"Avengers: Doomsday sigue a los Vengadores, los Cuatro Fantásticos, los X-Men y otros héroes de tres universos distintos que deben unir fuerzas —y dejar atrás sus recelos— para evitar el colapso del multiverso provocado por el Doctor Doom",
+    description:"Después de años de vivir en un mundo diferente, Steve Rogers, quien alguna vez fue el Capitán América, se enfrenta a una nueva amenaza: las incursiones. En este evento, tres mundos (los X-Men, los Avengers y Los 4 Fantásticos) deberán trabajar juntos para detener la colisión y descubrir el origen de la crisis.",
     trailerUrl: "trailers/",
     image: "images/avengers5-doomsday.webp",
     post: "posters/avengers5-doomsday.webp",
-    movie: "https://drive.google.com/file/d/14K4Je6q4t-k996EU_ZU54rneVzwdtKyf/preview",
+    movie: "https://drive.google.com/file/d/1utbU-xvkE4VIWqVb77tCPJOYjXeDClcr/preview",
     estreno: "maraton"
 },
 {
@@ -2369,11 +2367,11 @@ const MOVIES = [
     id: "leo-2023",
     title: "Leo",
     year: 2023,
-    duration: "1h ",
-    rating: "B",
-    calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    duration: "1h 42min",
+    rating: "A",
+    calidad: "720p",
+    genres: ["Comedia","Musical","Animación"],
+    description:"Leo y su compañera de terrario, la tortuga Squirtle, llevan décadas viendo pasar generaciones de alumnos. Cuando Leo se entera de que su especie suele vivir alrededor de 75 años —y cree que solo le queda uno—, planea escapar para conocer los Everglades. Sin embargo, la llegada de la estricta maestra sustituta Sra. Malkin y la dinámica de llevarse las mascotas a casa lo enredan en los problemas de los niños, a quienes termina ayudando.",
     trailerUrl: "",
     image: "images/leo-2023.webp",
     post: "posters/leo-2023.webp",
@@ -2489,11 +2487,11 @@ const MOVIES = [
     id: "the-proposal",
     title: "La Propuesta",
     year: 2014,
-    duration: "1h ",
-    rating: "B",
-    calidad: "360p",
-    genres: ["..."],
-    description:"No comparta este enlace ahora, este enlace dejará de existir al actualizarse la info de la pelicula.",
+    duration: "1h 48min",
+    rating: "A",
+    calidad: "720p",
+    genres: ["Comedia","Romances"],
+    description:"Margaret Tate, una poderosa editora de libros en Nueva York que, al borde de ser deportada a Canadá por su visa, finge estar comprometida con su asistente, Andrew Paxton, y viaja con él a Alaska para sostener la farsa ante su familia y un agente de inmigración.",
     trailerUrl: "trailers/",
     image: "images/the-proposal.webp",
     post: "posters/the-proposal.webp",
@@ -3028,8 +3026,7 @@ const MOVIES = [
     trailerUrl: "trailers/",
     image: "images/backrooms.webp",
     post: "posters/backrooms.webp",
-    movie: "https://drive.google.com/file/d/144bYfrTbd1Gv-loLy-e0r0GC9DlO8tw-/preview",
-    estreno:"maraton"
+    movie: "https://drive.google.com/file/d/144bYfrTbd1Gv-loLy-e0r0GC9DlO8tw-/preview"
 },
 {
     id: "movie-59",
@@ -3107,17 +3104,18 @@ const MOVIES = [
 },
 {
     id: "hoppers",
-    title: "Hoppers: Operación Castor | Próximamente",
+    title: "Hoppers: Operación Castor",
     year: 2026,
-    duration: "1h 44m",
+    duration: "1h 44min",
     rating: "B",
-    calidad: "1060p",
-    genres: ["Comedia","Ciencia Ficción"],
-    description:"...",
+    calidad: "720p",
+    genres: ["Comedia","Ciencia Ficción","Animación"],
+    description:"En esta aventura cómica de animación Mabel, una amante de los animales aprovecha la oportunidad de usar una nueva tecnología para hacer saltar su consciencia a un castor robot y comunicarse directamente con los animales. A la vez que hace descubrimientos increíbles, Mabel se hace amiga de un carismático castor y debe unir a todo el reino animal para enfrentarse a una amenaza humana inminente.",
     trailerUrl: "trailers/",
-    image: "posters/hoppers-2026",
+    image: "images/hoppers-2026.webp",
     post: "posters/hoppers-2026.webp",
-    movie: "..."
+    movie: "https://drive.google.com/file/d/1VT2MPD9i81Aq23upUShNkbWJfq9KSrGz/preview",
+    estreno:"maraton"
 },
 {
     id: "movie-61_master-of-universe",
@@ -3155,11 +3153,11 @@ const MOVIES = [
     id: "austin-powers3-goldmember",
     title: "Austin Powers 3: En el Miembro de Oro",
     year: 2002,
-    duration: "1h 30m",
+    duration: "1h 38min",
     rating: "B",
     calidad: "720p",
     genres: ["Acción","Comedia"],
-    description:"Tras fugarse de una cárcel de máxima seguridad, el Dr. Evil y Mini-Me unen fuerzas con Goldmember, un excéntrico villano obsesionado con el oro y la música disco. Juntos secuestran al legendario espía británico Nigel Powers, padre de Austin. Para rescatarlo, Austin viaja en el tiempo hasta 1975 y se reencuentra con Foxxy Cleopatra, una detective con quien tiene historia y que lo ayuda a investigar la guarida de los villanos. ",
+    description:"Tras fugarse de una cárcel de máxima seguridad, el Dr. Evil y Mini-Me unen fuerzas con Goldmember, un excéntrico villano obsesionado con el oro y la música disco. Juntos secuestran al legendario espía británico Nigel Powers, padre de Austin. Para rescatarlo, Austin viaja en el tiempo hasta 1975 y se reencuentra con Foxxy Cleopatra, una detective con quien tiene historia y que lo ayuda a investigar la guarida de los villanos.",
     keywords:[
       "Austin Powers En Goldmember"
     ],
@@ -3167,6 +3165,24 @@ const MOVIES = [
     image: "images/austin-powers3-goldmember.webp",
     post: "posters/austin-powers3-goldmember.webp",
     movie: "https://drive.google.com/file/d/1lNGkW-xPsGn72J6haxQ_iTIhwlCfXJHk/preview",
+    estreno:"maraton"
+},
+{
+    id: "steps-2026",
+    title: "Steps: Hermanastras",
+    year: 2026,
+    duration: "1h 42min",
+    rating: "A",
+    calidad: "1020p",
+    genres: ["Animación","Comedia","Fantasía","Aventura","Musical"],
+    description:"Lilith, la malvada hermanastra de Cenicienta roba la varita del Hada Madrina y condena al reino al tiránico dominio de Priscilla. Luego, se une a Cenicienta para escapar del bosque y emprender una épica aventura para salvar el reino.",
+    keywords:[
+      "cenicienta"
+    ],
+    trailerUrl: "trailers/",
+    image: "images/steps-2026.webp",
+    post: "posters/steps-2026.webp",
+    movie: "https://drive.google.com/file/d/1-PAmjwZp1ZeliwMFfgZX6wUSemXHJmGo/preview",
     estreno:"maraton"
 }
 ];
